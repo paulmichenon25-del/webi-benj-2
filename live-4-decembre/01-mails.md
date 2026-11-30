@@ -163,36 +163,41 @@ Benjamin
 
 ---
 
-### P2 · Dimanche 29 novembre, 19h30 · Preuve : les prix
+### P2 · Lundi 30 novembre, 19h30 · Preuve : les prix (citations vérifiées sur les captures)
 
-**Objet :** Ils ont osé monter leurs prix
-**Pré-header :** Et leurs clientes n'ont pas négocié
+**Objet :** « Deux fois plus cher, et elles n'ont pas négocié »
+**Pré-header :** Ce que mes élèves m'ont écrit après avoir monté leurs prix
 
 Salut {first_name},
 
 Le prix, c'est la peur n°1 des photographes que j'accompagne. Peur de faire fuir, peur qu'on te réponde « c'est trop cher ».
 
-Alors voilà ce que certains m'ont envoyé ces derniers mois :
+Alors aujourd'hui, je te laisse lire ce qu'ils m'ont écrit, tel quel.
 
-- une élève : de 180 € à 350 € la séance, et une première réservation à 595 € ;
-- Jessica, en Suisse : de 300 à 450 CHF la séance ;
-- une autre élève : tarifs doublés, et trois clientes qui n'ont pas négocié un seul instant, en partant de rien côté communication ;
-- un élève dont la toute première formule vendue sera peut-être celle à 1 350 €.
+Une élève, après avoir appliqué la méthode ART :
+« J'ai attiré immédiatement 3 femmes qui ont reconnu la valeur de mon travail et qui n'ont pas négocié un seul instant mes nouveaux tarifs, pourtant deux fois plus élevés ! Et je partais de rien niveau communication. »
 
-Ce qu'ils ont en commun, ce n'est pas l'audace. C'est qu'ils ont construit leur offre avant de toucher à leur prix.
+Jessica, en Suisse :
+« J'ai déjà 2 000 € de réservations pour cet été, en 4 shootings ! J'ai monté mes tarifs ! »
 
-Quand ce que tu proposes ne ressemble à rien d'autre, la cliente ne compare plus. Elle réserve.
+Maëllie, qui envisageait d'arrêter la photo il y a quelques mois :
+« J'ai vendu 3 séances à 800 €. »
+
+Une autre élève est passée de 180 € à 350 € la séance, puis a signé sa première réservation à 595 €.
+
+Ce qu'ils ont en commun, ce n'est pas l'audace. C'est qu'ils ont construit leur offre avant de toucher à leur prix. Quand ce que tu proposes ne ressemble à rien d'autre, la cliente ne compare plus. Elle réserve.
 
 Leurs captures, telles que je les ai reçues :
 👉 [Je regarde les témoignages]([LIEN TÉMOIGNAGES])
 
-Vendredi soir, je te montre le module où ça se construit, et la fiche qu'ils ont tous remplie.
+Vendredi 4 décembre à 20h, je te montre le module où ça se construit, et la fiche qu'ils ont tous remplie.
 👉 [J'ajoute le live à mon agenda]([LIEN AGENDA])
 
-Bon dimanche soir,
-Benjamin
+Le lien du live et les rappels passeront par le groupe WhatsApp :
+👉 [Je rejoins le groupe WhatsApp]([LIEN WHATSAPP])
 
-PS : si tu n'es pas encore dans le groupe WhatsApp, [c'est par ici]([LIEN WHATSAPP]).
+Belle soirée à toi,
+Benjamin
 
 ---
 
