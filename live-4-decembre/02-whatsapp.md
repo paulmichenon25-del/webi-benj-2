@@ -98,7 +98,9 @@ Texte sous la vidéo :
 >
 > Comptez environ 1h30. Installez-vous au calme, avec de quoi noter.
 >
-> En attendant vendredi, allez faire un tour sur la chaîne YouTube : il y a plein de petites vidéos où les élèves racontent leur parcours 👉 youtube.com/@FineArtAcademie
+> En attendant vendredi, allez faire un tour sur la chaîne YouTube : il y a plein de petites vidéos qui pourront sûrement vous être utiles 👉 youtube.com/@FineArtAcademie
+>
+> Et si une vidéo vous fait penser à une question, gardez-la pour vendredi : j'y répondrai avec grand plaisir.
 >
 > Le lien du live arrive ici jeudi.
 >
