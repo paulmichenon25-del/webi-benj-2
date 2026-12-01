@@ -121,3 +121,12 @@ Les mails sont écrits ; ces points sont marqués `[À CONFIRMER]` dans les fich
 **Le lien du live n'est envoyé qu'à partir du J-1 (jeudi 3/12)** : avant, les messages font ajouter la soirée à l'agenda et répondre « je serai là ».
 
 Rythme : un mail tous les deux jours jusqu'au J-2, puis tous les jours. C'est plus léger qu'en octobre (un par jour pendant 10 jours) : la base a déjà reçu beaucoup de mails cet automne, et le live est plus court (une seule soirée).
+
+## Mise à jour du 1er décembre : séquence allégée
+Décision de Paul : moins de mails avant le live.
+- Mar 01/12 : pas de mail. WhatsApp « programme de vendredi + chaîne YouTube » (W3 bis).
+- Mer 02/12 : un seul mail « programme de vendredi » (+ WhatsApp coulisses si Benjamin peut).
+- Jeu 03/12 : J-1 court avec le lien du live (mail + WhatsApp + SMS).
+- Ven 04/12 : jour J inchangé.
+Le mail P3 « Ils partaient de zéro » (vérifié) reste disponible pour l'après-live.
+

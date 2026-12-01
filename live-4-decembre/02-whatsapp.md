@@ -84,6 +84,27 @@ Texte sous la vidéo :
 > Douce soirée à vous,
 > Benjamin
 
+### W3 bis · Mardi 1er décembre · Programme de vendredi + chaîne YouTube (remplace le mail du jour, pour alléger)
+
+> Petit point sur vendredi 😊
+>
+> 📅 *Vendredi 4 décembre · 20h · en direct sur YouTube*
+>
+> Au programme :
+> 1️⃣ La visite de l'académie en partage d'écran : les modules, les fiches, la communauté
+> 2️⃣ Des élèves qui racontent où ils en étaient, et où ils en sont aujourd'hui
+> 3️⃣ Vos questions, toutes, sans filtre
+> 4️⃣ Une annonce, réservée à ceux qui seront là en direct
+>
+> Comptez environ 1h30. Installez-vous au calme, avec de quoi noter.
+>
+> En attendant vendredi, allez faire un tour sur la chaîne YouTube : il y a plein de petites vidéos où les élèves racontent leur parcours 👉 youtube.com/@FineArtAcademie
+>
+> Le lien du live arrive ici jeudi.
+>
+> Je vous embrasse,
+> Benjamin
+
 ### W4 · Mercredi 2 décembre, 19h · Coulisses (photo ou courte vidéo écran)
 
 > Je suis en train de préparer la visite de vendredi 👀
