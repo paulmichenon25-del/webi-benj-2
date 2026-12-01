@@ -230,34 +230,37 @@ PS : si tu n'es pas encore dans le groupe WhatsApp, [c'est par ici]([LIEN WHATSA
 
 ---
 
-### P3 · Mardi 1er décembre, 19h30 · Preuve : les débutants
+### P3 · Mardi 1er décembre, 19h30 · Preuve : les débutants (chiffres et citations vérifiés sur les captures)
 
 **Objet :** Ils partaient de zéro
-**Pré-header :** Jamais touché un appareil, ou presque
+**Pré-header :** « Je suis morte de trouille »
 
 Salut {first_name},
 
 « Je débute, c'est trop tôt pour moi. »
 
-C'est une des phrases que j'entends le plus pendant les appels. Alors je te présente ceux qui l'ont dite avant toi.
+C'est une des phrases que j'entends le plus. Alors je te présente ceux qui l'ont dite avant toi.
 
-**Jessica, à Neuchâtel.** Cinq mois avant de m'écrire, elle n'avait jamais touché un appareil photo. Son premier mois dans l'académie : 1 200 CHF.
+**Coralie.** Elle m'a écrit au bout de 10 jours dans l'académie : « 2 clientes signées à ma formule la plus haute… Je suis tellement reconnaissante, et en même temps je suis morte de trouille. »
+
+**Jessica, à Neuchâtel.** Cinq mois plus tôt, elle n'avait jamais touché un appareil photo. Puis : 2 200 € sur avril et juin, et 2 000 € déjà réservés pour l'été, en 4 séances.
+
+**Benjamin, au Mans.** Il n'avait jamais fait de portrait intime. Premier mois : 2 clientes signées, 1 299 € de chiffre d'affaires, acomptes encaissés. Son message : « On n'est même pas à la fin du mois. Franchement, ça marche. »
 
 **Chloé, à La Réunion.** Les bons mois, elle faisait 250 à 300 €. Deux mois après son arrivée : plus de 1 000 € en avril. Puis juillet complet, avec 6 réservations en 3 jours.
 
-**Philippe.** Un mois après la formation, deux clientes payantes. Et cette phrase qu'il m'a envoyée : « Les clientes pleurent quand elles voient les photos. »
+Et une élève débutante m'a raconté que des clientes avaient fait cinq heures de route pour venir chez elle.
 
-**Christophe.** Premier shooting, et déjà une recommandation avant même la retouche.
+Débuter, ce n'est pas un problème. C'est même le meilleur moment : tu pars directement sur de bonnes bases, au lieu de passer des années à corriger tes erreurs. La trouille, elle, fait partie du chemin. Coralie l'avait. Elle a signé quand même.
 
-Et une élève débutante qui m'a raconté que deux clientes faisaient cinq heures de route pour venir chez elle.
-
-Débuter, ce n'est pas un problème. C'est même le meilleur moment : tu pars directement sur de bonnes bases, au lieu de passer des années à corriger tes erreurs.
-
-Leurs vidéos et leurs captures :
+Leurs captures, telles que je les ai reçues :
 👉 [Je regarde les témoignages]([LIEN TÉMOIGNAGES])
 
-Vendredi 4 décembre, 20h, je te montre par où ils ont commencé.
+Vendredi 4 décembre à 20h, je te montre par où ils ont commencé.
 👉 [J'ajoute le live à mon agenda]([LIEN AGENDA])
+
+Le lien du live et les rappels passeront par le groupe WhatsApp :
+👉 [Je rejoins le groupe WhatsApp]([LIEN WHATSAPP])
 
 Je te fais des bisous,
 Benjamin
