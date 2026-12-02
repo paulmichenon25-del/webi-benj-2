@@ -484,7 +484,7 @@ Salut {first_name},
 
 Pendant notre appel, je t'avais montré l'académie en détail. Tu avais besoin de réfléchir, et je l'ai respecté.
 
-Hier soir, tu as pu voir autre chose : des élèves qui étaient exactement là où tu es, et qui ont raconté en direct ce qui a changé pour eux. Si tu n'as pas pu être là, [le replay est ici]([LIEN REPLAY]).
+Hier soir, tu as pu voir autre chose : des élèves qui étaient exactement là où tu es, et qui ont raconté ce qui a changé pour eux. Si tu n'as pas pu être là, [le replay est ici]([LIEN REPLAY]).
 
 Alors je te pose la question simplement : **qu'est-ce qui te retient encore ?**
 

@@ -7,7 +7,7 @@ Proposition de déroulé pour construire les slides et caler les témoignages. L
 | 20h00 | **Accueil** (5 min) | Bonjour au chat, « dites-moi d'où vous m'écrivez », laisser arriver les retardataires. Annoncer le programme et qu'il y aura une annonce à la fin, réservée aux présents. | Titre + programme |
 | 20h05 | **Pourquoi ce live** (5 min) | « Après chaque appel, on me dit : je veux voir avant de me lancer. Ce soir, je vous montre tout. » Rappel rapide de la promesse : vivre de la photo toute l'année grâce au boudoir. | 1 slide |
 | 20h10 | **La visite de Skool** (25 min) | Partage d'écran. Dans l'ordre : l'accueil, le parcours et le déblocage progressif, un module technique ouvert (une vraie vidéo, quelques secondes), un module Méthode ART avec sa fiche (le Questionnaire Fondations), les ressources (kit de tarification, contrats, presets), la communauté (un post de critique photo, avec accord), le calendrier des lives. | Plan de la formation en 1 slide (6 modules technique + 5 Méthode ART) |
-| 20h35 | **Témoignage 1** (5 min) | Ex. un élève parti de zéro ou débutant boudoir. | Prénom + 1 chiffre clé |
+| 20h35 | **Témoignage vidéo 1** (5 min, vidéo enregistrée passée en partage d'écran, son de l'onglet activé) | Ex. un élève parti de zéro ou débutant boudoir. | Prénom + 1 chiffre clé |
 | 20h40 | **« La première semaine »** (5 min) | Concrètement, ce que fait un nouvel élève les 7 premiers jours, puis le premier mois. Ça rend l'achat tangible. | 1 slide calendrier |
 | 20h45 | **Témoignage 2** (5 min) | Ex. un photographe mariage / portrait qui a ajouté le boudoir. | |
 | 20h50 | **Témoignage 3** (5 min) | Ex. quelqu'un qui faisait déjà du boudoir et a monté ses prix. | |
@@ -28,3 +28,6 @@ Proposition de déroulé pour construire les slides et caler les témoignages. L
 ## Diaporama Canva
 « Live Portes ouvertes · 4 décembre » (22 slides, gabarit des lives d'octobre) : https://www.canva.com/d/A_5gz2_cWIMrc7i
 Chiffres des élèves vérifiés sur leurs captures (page témoignages). Offre décidée le 2/12 (audit offert + lives hebdo avec intervenants) : slides 8, 19 et 23. Reste à remplir : [DATE LIMITE] (slides 19 et 23).
+
+## Mise à jour du 2 décembre
+Pas d'invité en direct (StreamYard non maîtrisé) : les témoignages d'élèves sont des vidéos enregistrées, passées en partage d'écran. Dans la com, on parle d'élèves qui « racontent leur parcours », sans promettre de direct.
