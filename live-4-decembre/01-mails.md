@@ -304,6 +304,45 @@ Benjamin
 
 ---
 
+### M-PROG · Mercredi 2 décembre, 19h30 · Le programme de vendredi (séquence allégée, remplace M5)
+
+**Objet :** Vendredi soir, voici ce qui t'attend
+**Pré-header :** Le programme du live, et comment t'y préparer
+
+Salut {first_name},
+
+Vendredi 4 décembre, à 20h, je t'ouvre les portes de l'académie en direct sur YouTube. Voici exactement comment va se passer la soirée.
+
+**1 · La visite.** Je partage mon écran et je te fais faire le tour de l'académie, comme si tu venais d'arriver : les modules et l'ordre dans lequel ils se débloquent, les fiches pratiques, la communauté, les lives.
+
+**2 · Les élèves.** Des photographes qui étaient exactement là où tu es racontent ce qu'ils ont mis en place, et où ils en sont aujourd'hui. Avec leurs vrais chiffres.
+
+**3 · Tes questions.** Le prix, le temps, ton niveau, ta situation. Je réponds à tout, sans filtre.
+
+**4 · L'annonce.** Une surprise réservée à ceux qui seront là en direct, jusqu'à la fin.
+
+Compte environ une heure et demie.
+
+Pour que la soirée te serve vraiment :
+
+- note dès maintenant la question qui te bloque encore, même celle qui te paraît bête ;
+- installe-toi au calme, avec de quoi noter et quelque chose de bon à boire.
+
+Je t'envoie le lien du live demain. En attendant, bloque ta soirée :
+👉 [J'ajoute le live à mon agenda]([LIEN AGENDA])
+
+Et si tu as un moment d'ici là, il y a plein de petites vidéos sur ma chaîne YouTube qui pourront sûrement t'être utiles :
+👉 [Je découvre la chaîne](https://www.youtube.com/@FineArtAcademie)
+
+Si l'une d'elles te fait penser à une question, garde-la pour vendredi : j'y répondrai avec grand plaisir.
+
+Je te fais des bisous,
+Benjamin
+
+PS : le lien du live passera aussi par le [groupe WhatsApp]([LIEN WHATSAPP]).
+
+---
+
 ### M6 · Jeudi 3 décembre, 19h30 · J-1
 
 **Objet :** Demain soir, je t'ouvre les portes
