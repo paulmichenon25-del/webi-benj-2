@@ -12,7 +12,7 @@ Expéditeur : Benjamin - Photo (benjamin@fineartacademie.com). Variable prénom 
 | `[LIEN TÉMOIGNAGES]` | https://temoignages.fineart-academie.com |
 | `[LIEN WHATSAPP]` | https://chat.whatsapp.com/Hl0fILz0BsuKwAapGSL3Vr (groupe d'octobre · vérifier qu'il est toujours actif) |
 | `[LIEN REPLAY]` | Replay du live (YouTube non répertorié), en ligne jusqu'à la date limite |
-| `[BONUS]` | Bonus du soir · [À CONFIRMER avec Benjamin, voir README §4] |
+| `[BONUS]` | Décidé le 2/12 : audit offert (appel de coaching individuel) + lives chaque semaine avec intervenants (Nicolas, Samantha) |
 | `[DATE LIMITE]` | Proposé : mercredi 9 décembre à minuit · [À CONFIRMER] |
 
 Envoi : **toute la base** = S1 + S2, élèves exclus. Les mails **S1-B et S1-C** vont uniquement aux personnes qui ont eu un appel sans s'inscrire.
@@ -461,7 +461,7 @@ Si tu n'as pas pu être là, ou si tu veux revoir un passage, le replay est ici 
 
 Et voici ce que j'ai annoncé en direct :
 
-**Jusqu'au [DATE LIMITE], si tu rejoins l'académie, tu reçois [BONUS].**
+**Jusqu'au [DATE LIMITE], si tu rejoins l'académie, tu reçois un audit offert (un appel de coaching individuel avec moi), et l'accès aux nouveaux lives chaque semaine, avec des intervenants comme Nicolas et Samantha pour t'aider sur ta stratégie de contenu.**
 
 Après cette date, le bonus disparaît, et le replay aussi.
 
@@ -494,7 +494,7 @@ Si c'est le doute (« est-ce que je vais y arriver ? »), c'est normal. Les él�
 
 Réponds-moi en une ligne, ici ou [sur WhatsApp](https://wa.me/33758182973). Je te réponds personnellement.
 
-Et pour rappel, [BONUS] reste valable jusqu'au [DATE LIMITE].
+Et pour rappel, l'audit offert reste valable jusqu'au [DATE LIMITE].
 
 Je te fais des bisous,
 Benjamin
@@ -571,7 +571,7 @@ Celle de Samantha me fait sourire. Moi, je préfère que tu te lances les yeux g
 Tous ces messages, avec les captures et les vidéos :
 👉 [Je regarde les témoignages]([LIEN TÉMOIGNAGES])
 
-Et si tu veux que le prochain message soit le tien, il te reste jusqu'au [DATE LIMITE] pour profiter de [BONUS] :
+Et si tu veux que le prochain message soit le tien, il te reste jusqu'au [DATE LIMITE] pour profiter de l'audit offert :
 👉 [Je réserve mon appel]([LIEN APPEL])
 
 Je te fais des bisous,
@@ -586,7 +586,7 @@ Benjamin
 
 Salut {first_name},
 
-Petit mail rapide : le bonus des portes ouvertes s'arrête demain soir à minuit.
+Petit mail rapide : l'audit offert des portes ouvertes s'arrête demain soir à minuit.
 
 Est-ce que je te garde une place ?
 
@@ -605,9 +605,9 @@ Benjamin
 
 Salut {first_name},
 
-Petit rappel, parce que je préfère te prévenir plutôt que tu le regrettes : **demain, mercredi 9 décembre à minuit**, le bonus des portes ouvertes s'arrête, et le replay du live aussi.
+Petit rappel, parce que je préfère te prévenir plutôt que tu le regrettes : **demain, mercredi 9 décembre à minuit**, l'audit offert des portes ouvertes s'arrête, et le replay du live aussi.
 
-[BONUS]
+Si tu rejoins l'académie d'ici là, tu reçois un audit offert (un appel de coaching individuel avec moi), et l'accès aux nouveaux lives chaque semaine, avec des intervenants comme Nicolas et Samantha pour t'aider sur ta stratégie de contenu.
 
 Si tu hésites encore, voilà ce que je te propose : prends un appel avec moi demain. On regarde ta situation ensemble, honnêtement. Si ce n'est pas le bon moment, je te le dirai.
 👉 [Je réserve mon appel]([LIEN APPEL])
@@ -627,7 +627,7 @@ Benjamin
 
 Salut {first_name},
 
-C'est aujourd'hui. Ce soir à minuit, les portes ouvertes se referment : le bonus s'arrête, et le replay n'est plus en ligne.
+C'est aujourd'hui. Ce soir à minuit, les portes ouvertes se referment : l'audit offert s'arrête, et le replay n'est plus en ligne.
 
 Je ne vais pas te faire un long discours. Tu as vu l'académie de l'intérieur, tu as entendu les élèves, tu sais ce que tu veux construire.
 
@@ -650,7 +650,7 @@ Benjamin
 
 {first_name}, petit dernier message, promis.
 
-À minuit, le bonus des portes ouvertes disparaît.
+À minuit, l'audit offert des portes ouvertes disparaît.
 
 👉 [Je réserve mon appel]([LIEN APPEL])
 👉 [J'écris à Benjamin sur WhatsApp](https://wa.me/33758182973)

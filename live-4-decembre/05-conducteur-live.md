@@ -27,4 +27,4 @@ Proposition de déroulé pour construire les slides et caler les témoignages. L
 
 ## Diaporama Canva
 « Live Portes ouvertes · 4 décembre » (22 slides, gabarit des lives d'octobre) : https://www.canva.com/d/A_5gz2_cWIMrc7i
-Chiffres des élèves vérifiés sur leurs captures (page témoignages). Reste à remplir : [BONUS] et [DATE LIMITE] (slides 18 et 22).
+Chiffres des élèves vérifiés sur leurs captures (page témoignages). Offre décidée le 2/12 (audit offert + lives hebdo avec intervenants) : slides 8, 19 et 23. Reste à remplir : [DATE LIMITE] (slides 19 et 23).

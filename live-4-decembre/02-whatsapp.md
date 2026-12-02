@@ -134,7 +134,7 @@ Texte sous la vidéo :
 
 > Merci pour hier soir ❤️ Vous avez été nombreux, et vos questions étaient top.
 > Le replay est ici, jusqu'au [DATE LIMITE] : [LIEN REPLAY]
-> Comme annoncé en direct : jusqu'au [DATE LIMITE], si vous rejoignez l'académie, vous recevez [BONUS].
+> Comme annoncé en direct : jusqu'au [DATE LIMITE], si vous rejoignez l'académie, vous recevez un audit offert (un appel de coaching individuel avec moi), et l'accès aux nouveaux lives chaque semaine, avec des intervenants comme Nicolas et Samantha.
 > Pour en parler avec moi : [LIEN APPEL]
 
 ### W9 · Lundi 7 décembre, 19h · Vidéo témoignage
@@ -145,7 +145,7 @@ Texte sous la vidéo :
 
 ### W10 · Mardi 8 décembre, 18h · Vocal
 
-> « Petit rappel : demain soir à minuit, les portes ouvertes se referment. Le bonus s'arrête, le replay aussi. Si vous hésitez encore, prenez un appel avec moi demain, on regarde votre situation ensemble, honnêtement. Le lien est en dessous. Je vous embrasse. »
+> « Petit rappel : demain soir à minuit, les portes ouvertes se referment. L'audit offert s'arrête, le replay aussi. Si vous hésitez encore, prenez un appel avec moi demain, on regarde votre situation ensemble, honnêtement. Le lien est en dessous. Je vous embrasse. »
 
 > 👉 [LIEN APPEL]
 
@@ -201,7 +201,7 @@ Réponses types selon l'objection (à adapter) :
 
 ### B5 · Mercredi 9 décembre, midi · Dernier jour (à ceux qui ont échangé mais pas tranché)
 
-> {prénom}, petit message : le bonus des portes ouvertes s'arrête ce soir à minuit. Est-ce que je te garde une place ? Si oui, je t'envoie le lien en une ou plusieurs fois, comme tu préfères. Et si c'est non pour l'instant, pas de souci du tout, dis-le-moi simplement 😊
+> {prénom}, petit message : l'audit offert des portes ouvertes s'arrête ce soir à minuit. Est-ce que je te garde une place ? Si oui, je t'envoie le lien en une ou plusieurs fois, comme tu préfères. Et si c'est non pour l'instant, pas de souci du tout, dis-le-moi simplement 😊
 
 ---
 
