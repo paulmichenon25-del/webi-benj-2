@@ -17,6 +17,13 @@ Trois SMS, pas plus. Même outil que pour les webinaires précédents (dossier D
 {prénom}, demain 20h Benjamin te fait visiter l'académie en direct sur YouTube : modules, élèves, questions. Ton lien : youtube.com/live/CczMRXz22_4 [STOP]
 ```
 
+### SMS 1 bis · Vendredi 4 décembre, 11h · matin du jour J · S1 + S2
+(Même rôle que le SMS du matin de juillet : « C'est ce soir, 20h, bloque ta soirée ».)
+
+```
+Salut {first_name} ! C'est ce soir 20h : Benjamin ouvre les portes de l'académie en direct. Ton lien : youtube.com/live/CczMRXz22_4 [STOP]
+```
+
 ### SMS 2 · Vendredi 4 décembre, 19h · H-1 · S1 + S2
 
 ```
