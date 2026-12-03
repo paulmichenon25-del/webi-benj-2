@@ -5,7 +5,7 @@ Trois parties :
 - **B. Les messages individuels de Benjamin** (tutoiement, depuis son numéro) : **c'est là que se fait le closing.** Les ventes d'octobre sont tombées juste après les échanges directs.
 - **C. Les élèves** : un message sur Skool pour les inviter, et le brief des témoins.
 
-Liens : `[LIEN AGENDA]` (lien Google Agenda défini dans `01-mails.md`), `[LIEN LIVE]` (YouTube, à partir du J-1 seulement), `[LIEN APPEL]` (https://app.iclosed.io/e/Klocka/appel), `[LIEN REPLAY]`, `[LIEN TÉMOIGNAGES]` (https://temoignages.fineart-academie.com), `[BONUS]`, `[DATE LIMITE]`.
+Liens : `[LIEN AGENDA]` (lien Google Agenda défini dans `01-mails.md`), `https://youtube.com/live/CczMRXz22_4` (YouTube, à partir du J-1 seulement), `[LIEN APPEL]` (https://app.iclosed.io/e/Klocka/appel), `[LIEN REPLAY]`, `[LIEN TÉMOIGNAGES]` (https://temoignages.fineart-academie.com), `[BONUS]`, `[DATE LIMITE]`.
 
 ---
 
@@ -117,7 +117,7 @@ Texte sous la vidéo :
 
 > « C'est demain soir ! Vendredi, 20h, je vous ouvre les portes de l'académie. Pensez à préparer vos questions, installez-vous dans un coin tranquille, quelque chose de bon à boire. Et j'aurai une petite annonce pour ceux qui seront là en direct. Le lien est juste en dessous. À demain. »
 
-> 👉 [LIEN LIVE]
+> 👉 https://youtube.com/live/CczMRXz22_4
 
 ### W5 bis · Jeudi 3 décembre, 18h · J-1 texte avec le lien
 
@@ -126,7 +126,7 @@ Texte sous la vidéo :
 > 📅 *Vendredi 4 décembre · 20h · en direct sur YouTube*
 >
 > Voici le lien du live 👇
-> [LIEN LIVE]
+> https://youtube.com/live/CczMRXz22_4
 >
 > Cliquez dessus dès maintenant et activez le rappel « Me notifier » : YouTube vous préviendra au moment où on commence.
 >
@@ -139,12 +139,12 @@ Texte sous la vidéo :
 
 > C'est ce soir ! 20h, en direct sur YouTube.
 > Je vous fais visiter l'académie, des élèves témoignent, et je réponds à toutes vos questions.
-> 👉 [LIEN LIVE]
+> 👉 https://youtube.com/live/CczMRXz22_4
 
 ### W7 · Vendredi 4 décembre, 19h55 · Vidéo selfie (≈ 15 s)
 
 > « Je suis installé, le micro marche. Enfin, je crois. On commence dans 5 minutes ! »
-> 👉 [LIEN LIVE]
+> 👉 https://youtube.com/live/CczMRXz22_4
 
 ### W8 · Samedi 5 décembre, 11h · Texte
 
@@ -192,12 +192,12 @@ Priorité : les appels d'octobre, puis ceux de juillet. Et en premier ceux qui a
 
 ### B2 · Jeudi 3 décembre · Le lien (à tous ; pour ceux qui n'ont pas répondu à B1, c'est aussi la relance)
 
-> Hello {prénom} ! Comme promis, voici le lien pour demain soir 20h 😊 [LIEN LIVE]
+> Hello {prénom} ! Comme promis, voici le lien pour demain soir 20h 😊 https://youtube.com/live/CczMRXz22_4
 > Si tu as une question qui te bloque encore, pose-la-moi dans le chat, je la prendrai en direct.
 
 ### B3 · Vendredi 4 décembre, 17h · Jour J (à ceux qui ont dit oui)
 
-> Ce soir 20h ! Hâte de te voir dans le chat {prénom} 🙌 [LIEN LIVE]
+> Ce soir 20h ! Hâte de te voir dans le chat {prénom} 🙌 https://youtube.com/live/CczMRXz22_4
 
 ### B4 · Lundi 7 décembre · Relance après le live
 

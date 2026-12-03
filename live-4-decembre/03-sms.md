@@ -14,13 +14,13 @@ Trois SMS, pas plus. Même outil que pour les webinaires précédents (dossier D
 ### SMS 1 · Jeudi 3 décembre, 18h · J-1 · S1 + S2
 
 ```
-{prénom}, demain 20h Benjamin te fait visiter l'académie en direct sur YouTube : modules, élèves, questions. Ton lien : [LIEN COURT LIVE] [STOP]
+{prénom}, demain 20h Benjamin te fait visiter l'académie en direct sur YouTube : modules, élèves, questions. Ton lien : youtube.com/live/CczMRXz22_4 [STOP]
 ```
 
 ### SMS 2 · Vendredi 4 décembre, 19h · H-1 · S1 + S2
 
 ```
-C'est dans 1h ! A 20h, Benjamin ouvre les portes de l'académie en direct. Prépare tes questions : [LIEN COURT LIVE] [STOP]
+C'est dans 1h ! A 20h, Benjamin ouvre les portes de l'académie en direct. Prépare tes questions : youtube.com/live/CczMRXz22_4 [STOP]
 ```
 
 ### SMS 3 · Mardi 8 décembre, 18h · Date limite J-1 · S1 + S2 non inscrits

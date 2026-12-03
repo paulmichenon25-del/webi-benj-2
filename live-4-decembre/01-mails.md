@@ -6,7 +6,7 @@ Expéditeur : Benjamin - Photo (benjamin@fineartacademie.com). Variable prénom 
 
 | Repère | Lien |
 |---|---|
-| `[LIEN LIVE]` | URL du live YouTube programmé · **n'apparaît qu'à partir du J-1 (M6)**, avant on renvoie vers l'agenda |
+| `https://youtube.com/live/CczMRXz22_4` | URL du live YouTube programmé · **n'apparaît qu'à partir du J-1 (M6)**, avant on renvoie vers l'agenda |
 | `[LIEN AGENDA]` | `https://calendar.google.com/calendar/render?action=TEMPLATE&text=Portes%20ouvertes%20de%20l%27acad%C3%A9mie%20avec%20Benjamin&dates=20261204T190000Z%2F20261204T203000Z&details=Live%20en%20direct%20sur%20YouTube.%20Le%20lien%20t%27arrive%20par%20mail%20et%20sur%20WhatsApp%20avant%20le%20live.&ctz=Europe%2FParis` (prêt à l'emploi, sans le lien du live) |
 | `[LIEN APPEL]` | https://app.iclosed.io/e/Klocka/appel |
 | `[LIEN TÉMOIGNAGES]` | https://temoignages.fineart-academie.com |
@@ -353,7 +353,7 @@ Salut {first_name},
 C'est demain. Vendredi 4 décembre, à 20h, je t'ouvre les portes de l'académie en direct sur YouTube.
 
 Voici ton lien pour rejoindre le live :
-👉 [Je rejoins le live]([LIEN LIVE])
+👉 [Je rejoins le live](https://youtube.com/live/CczMRXz22_4)
 
 Clique dessus dès maintenant et active le rappel : YouTube te préviendra au moment où on commence.
 
@@ -378,7 +378,7 @@ Salut {first_name},
 C'est demain. Vendredi 4 décembre, 20h, on se retrouve en direct sur YouTube.
 
 Ton lien pour rejoindre le live :
-👉 [Je rejoins le live]([LIEN LIVE])
+👉 [Je rejoins le live](https://youtube.com/live/CczMRXz22_4)
 
 Voici comment va se passer la soirée :
 
@@ -414,7 +414,7 @@ Salut {first_name},
 Ce soir, 20h, j'ouvre les portes de l'académie en direct.
 
 Ton lien :
-👉 [Je rejoins le live]([LIEN LIVE])
+👉 [Je rejoins le live](https://youtube.com/live/CczMRXz22_4)
 
 Prépare tes questions, je garde du temps pour toutes les prendre.
 
@@ -436,7 +436,7 @@ Une petite chose à faire d'ici là : écris sur un papier **la seule question q
 
 Pose-la-moi dans le chat ce soir. Je te réponds en direct, honnêtement. Si l'académie n'est pas faite pour toi, je te le dirai aussi.
 
-👉 [Je rejoins le live à 20h]([LIEN LIVE])
+👉 [Je rejoins le live à 20h](https://youtube.com/live/CczMRXz22_4)
 
 À tout à l'heure,
 Benjamin
@@ -451,7 +451,7 @@ Benjamin
 {first_name}, je suis installé, le micro marche (enfin, je crois).
 
 On commence dans 15 minutes :
-👉 [Je rejoins le live]([LIEN LIVE])
+👉 [Je rejoins le live](https://youtube.com/live/CczMRXz22_4)
 
 Benjamin
 
@@ -464,7 +464,7 @@ Benjamin
 
 {first_name}, on vient de commencer la visite, tu n'as encore rien raté.
 
-👉 [Je rejoins le live]([LIEN LIVE])
+👉 [Je rejoins le live](https://youtube.com/live/CczMRXz22_4)
 
 Benjamin
 
