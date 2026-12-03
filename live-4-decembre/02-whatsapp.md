@@ -119,6 +119,22 @@ Texte sous la vidéo :
 
 > 👉 [LIEN LIVE]
 
+### W5 bis · Jeudi 3 décembre, 18h · J-1 texte avec le lien
+
+> C'est demain soir ! 😊
+>
+> 📅 *Vendredi 4 décembre · 20h · en direct sur YouTube*
+>
+> Voici le lien du live 👇
+> [LIEN LIVE]
+>
+> Cliquez dessus dès maintenant et activez le rappel « Me notifier » : YouTube vous préviendra au moment où on commence.
+>
+> Préparez vos questions, installez-vous au calme avec de quoi noter, et restez jusqu'au bout : j'aurai une annonce pour ceux qui seront là en direct.
+>
+> À demain,
+> Benjamin
+
 ### W6 · Vendredi 4 décembre, 18h · Texte
 
 > C'est ce soir ! 20h, en direct sur YouTube.

@@ -343,6 +343,31 @@ PS : le lien du live passera aussi par le [groupe WhatsApp]([LIEN WHATSAPP]).
 
 ---
 
+### M6 bis · Jeudi 3 décembre, 19h30 · J-1 court (séquence allégée, remplace M6)
+
+**Objet :** C'est demain soir
+**Pré-header :** Ton lien pour vendredi 20h
+
+Salut {first_name},
+
+C'est demain. Vendredi 4 décembre, à 20h, je t'ouvre les portes de l'académie en direct sur YouTube.
+
+Voici ton lien pour rejoindre le live :
+👉 [Je rejoins le live]([LIEN LIVE])
+
+Clique dessus dès maintenant et active le rappel : YouTube te préviendra au moment où on commence.
+
+Ce que je t'ai préparé : la visite de l'académie en partage d'écran, des élèves qui racontent leur parcours, tes questions, et une annonce réservée à ceux qui seront là en direct.
+
+Une dernière chose : note ce soir la question qui te bloque encore. Demain, je la prends en direct.
+
+À demain soir,
+Benjamin
+
+PS : les rappels de dernière minute passent aussi par le [groupe WhatsApp]([LIEN WHATSAPP]).
+
+---
+
 ### M6 · Jeudi 3 décembre, 19h30 · J-1
 
 **Objet :** Demain soir, je t'ouvre les portes
