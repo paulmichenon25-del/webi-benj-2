@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/replay", destination: "/replay.html" },
       { source: "/replay/soiree-2", destination: "/replay-soiree-2.html" },
+      { source: "/replay/portes-ouvertes", destination: "/replay-portes-ouvertes.html" },
     ];
   },
 };
