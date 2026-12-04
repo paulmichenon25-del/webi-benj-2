@@ -27,7 +27,7 @@ Trois SMS, pas plus. Même outil que pour les webinaires précédents (dossier D
 ### SMS 5 minutes avant · Vendredi 4 décembre, 19h55 · S1 + S2 (si Paul l'envoie aussi)
 
 ```
-{first_name}, on commence dans 5 min ! Benjamin ouvre les portes de l'academie en direct sur YouTube. Rejoins-nous : https://youtube.com/live/CczMRXz22_4
+{first_name}, je lance le live dans 5 min ! Pose-moi ta question dans le chat et reste jusqu'au bout, j'ai une annonce : https://youtube.com/live/CczMRXz22_4
 ```
 
 ### SMS 1 bis (optionnel, ajouté le 3/12, non retenu) · Vendredi 4 décembre, 11h · S1 + S2
