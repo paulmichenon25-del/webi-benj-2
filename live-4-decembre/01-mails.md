@@ -472,26 +472,24 @@ Benjamin
 
 ## APRÈS LE LIVE · CLÔTURE
 
-### M11 · Samedi 5 décembre, 9h · Replay + offre
+### M11 · Samedi 5 décembre, 9h · Replay + offre (réécrit le 5/12 : sans date limite)
 
 **Objet :** Merci pour hier soir
 **Pré-header :** Le replay, et ce que j'ai annoncé
 
 Salut {first_name},
 
-Merci pour hier soir. Vos questions dans le chat, vos messages, les élèves qui ont pris le temps de témoigner : j'ai fini la soirée avec un grand sourire.
+Merci pour hier soir. Vos questions dans le chat, vos messages : j'ai fini la soirée avec le sourire (et promis, le micro sera réglé la prochaine fois).
 
 Si tu n'as pas pu être là, ou si tu veux revoir un passage, le replay est ici :
-👉 [Je regarde le replay]([LIEN REPLAY])
+👉 [Je regarde le replay](https://live.benjaminphoto.space/replay/portes-ouvertes)
 
 Et voici ce que j'ai annoncé en direct :
 
-**Jusqu'au [DATE LIMITE], si tu rejoins l'académie, tu reçois un audit offert (un appel de coaching individuel avec moi), et l'accès aux nouveaux lives chaque semaine, avec des intervenants comme Nicolas et Samantha pour t'aider sur ta stratégie de contenu.**
-
-Après cette date, le bonus disparaît, et le replay aussi.
+**En ce moment, si tu rejoins l'académie, tu reçois un audit offert : un appel de coaching individuel avec moi pour faire le point sur ton activité. Et tu as accès aux lives chaque mois, avec des intervenants comme Nicolas et Samantha pour t'aider sur ta stratégie de contenu.**
 
 Si tu sens que c'est le moment, réserve ton appel avec moi. On regarde ensemble ta situation, et on voit si c'est le bon chemin pour toi :
-👉 [Je réserve mon appel]([LIEN APPEL])
+👉 [Je réserve mon appel](https://app.iclosed.io/e/Klocka/appel)
 
 Je te fais des bisous,
 Benjamin
@@ -500,7 +498,7 @@ PS : tu as déjà eu ton appel avec moi ? Pas besoin d'en refaire un complet. R�
 
 ---
 
-### S1-B · Samedi 5 décembre, 14h · Uniquement S1
+### S1-B · Samedi 5 décembre, 14h · Uniquement S1 (réécrit le 5/12 : sans date limite)
 
 **Objet :** Suite à notre appel
 **Pré-header :** Ce qu'il te reste à savoir pour décider
@@ -509,7 +507,7 @@ Salut {first_name},
 
 Pendant notre appel, je t'avais montré l'académie en détail. Tu avais besoin de réfléchir, et je l'ai respecté.
 
-Hier soir, tu as pu voir autre chose : des élèves qui étaient exactement là où tu es, et qui ont raconté ce qui a changé pour eux. Si tu n'as pas pu être là, [le replay est ici]([LIEN REPLAY]).
+Hier soir, tu as pu voir autre chose : des élèves qui étaient exactement là où tu es, et qui ont raconté ce qui a changé pour eux. Si tu n'as pas pu être là, [le replay est ici](https://live.benjaminphoto.space/replay/portes-ouvertes).
 
 Alors je te pose la question simplement : **qu'est-ce qui te retient encore ?**
 
@@ -519,7 +517,7 @@ Si c'est le doute (« est-ce que je vais y arriver ? »), c'est normal. Les él�
 
 Réponds-moi en une ligne, ici ou [sur WhatsApp](https://wa.me/33758182973). Je te réponds personnellement.
 
-Et pour rappel, l'audit offert reste valable jusqu'au [DATE LIMITE].
+Et pour rappel, l'audit offert avec l'inscription, c'est en ce moment.
 
 Je te fais des bisous,
 Benjamin

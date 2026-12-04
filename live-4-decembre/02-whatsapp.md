@@ -146,12 +146,14 @@ Texte sous la vidéo :
 > « Je suis installé, le micro marche. Enfin, je crois. On commence dans 5 minutes ! »
 > 👉 https://youtube.com/live/CczMRXz22_4
 
-### W8 · Samedi 5 décembre, 11h · Texte
+### W8 · Samedi 5 décembre, 11h · Texte (réécrit le 5/12 : sans date limite)
 
-> Merci pour hier soir ❤️ Vous avez été nombreux, et vos questions étaient top.
-> Le replay est ici, jusqu'au [DATE LIMITE] : [LIEN REPLAY]
-> Comme annoncé en direct : jusqu'au [DATE LIMITE], si vous rejoignez l'académie, vous recevez un audit offert (un appel de coaching individuel avec moi), et l'accès aux nouveaux lives chaque semaine, avec des intervenants comme Nicolas et Samantha.
-> Pour en parler avec moi : [LIEN APPEL]
+> Merci pour hier soir ❤️ Vos questions et vos messages m'ont fait très plaisir.
+> Le replay est en ligne 👇 https://live.benjaminphoto.space/replay/portes-ouvertes
+> Comme annoncé en direct : en ce moment, si vous rejoignez l'académie, vous recevez un audit offert (un appel de coaching individuel avec moi), et l'accès aux lives chaque mois avec des intervenants comme Nicolas et Samantha.
+> Pour en parler avec moi, réservez un appel ici 👇 https://app.iclosed.io/e/Klocka/appel
+> Ou écrivez-moi directement en privé.
+> Benjamin
 
 ### W9 · Lundi 7 décembre, 19h · Vidéo témoignage
 
