@@ -17,8 +17,14 @@ Trois SMS, pas plus. Même outil que pour les webinaires précédents (dossier D
 {prénom}, demain 20h Benjamin te fait visiter l'académie en direct sur YouTube : modules, élèves, questions. Ton lien : youtube.com/live/CczMRXz22_4 [STOP]
 ```
 
-### SMS retenu le 4/12 · Vendredi 4 décembre, 19h55 · le seul SMS envoyé · S1 + S2
-(Décision de Paul : un seul SMS, juste avant le début. Envoyé avec l'outil d'envoi Twilio, sans accents.)
+### SMS du matin · Vendredi 4 décembre, 10h30 · S1 + S2
+(Décision de Paul le 4/12 : envoi dès le matin. Outil d'envoi Twilio, sans accents.)
+
+```
+{first_name}, c'est ce soir 20h ! Benjamin ouvre les portes de l'academie en direct sur YouTube. Active le rappel ici : https://youtube.com/live/CczMRXz22_4
+```
+
+### SMS 5 minutes avant · Vendredi 4 décembre, 19h55 · S1 + S2 (si Paul l'envoie aussi)
 
 ```
 {first_name}, on commence dans 5 min ! Benjamin ouvre les portes de l'academie en direct sur YouTube. Rejoins-nous : https://youtube.com/live/CczMRXz22_4
