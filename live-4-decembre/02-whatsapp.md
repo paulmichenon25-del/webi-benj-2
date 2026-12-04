@@ -242,3 +242,20 @@ Réponses types selon l'objection (à adapter) :
 > - Tes vrais mots, tes vrais chiffres si tu as envie de les partager, rien de préparé : c'est ça qui touche.
 > - Un endroit calme, la caméra à hauteur des yeux, une lumière face à toi.
 > Merci encore, ça compte énormément ❤️
+
+---
+
+## Mise à jour du 4 décembre (jour J)
+Envoyé : WhatsApp de 11h. Pas de message perso à 17h. Restent :
+
+### 18h · Vidéo de Benjamin (script envoyé à Benjamin) + légende
+Script (≈ 30 s, vertical, vouvoiement) :
+> « Coucou tout le monde ! Dans deux heures, on se retrouve en direct. Je suis en train de tout préparer : ce soir, je vous montre l'académie de l'intérieur, comme si vous étiez déjà élève. Une petite chose d'ici là : notez la question qui vous bloque encore, celle qui vous empêche de vous lancer, et posez-la-moi dans le chat. Je vous réponds en direct, honnêtement. Et restez jusqu'au bout, j'ai une annonce pour ceux qui seront là. À tout à l'heure ! »
+
+Légende : « Un petit mot de Benjamin avant ce soir 🎥 / 20h, en direct sur YouTube / lien »
+
+### 19h55 · Texte
+> On commence dans 5 minutes ! 🎬 Je suis installé, venez me dire bonjour dans le chat 👇 lien
+
+### 20h10 · Retardataires
+> C'est parti, on est en direct ! 🔴 Si vous arrivez maintenant, ce n'est pas trop tard : on commence tout juste la visite de l'académie. 👉 lien
