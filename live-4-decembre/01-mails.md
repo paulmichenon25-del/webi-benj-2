@@ -555,7 +555,7 @@ Benjamin
 
 ---
 
-### M13 · Lundi 7 décembre, 19h30 · Les témoignages de Benjamin M. et Samantha (réécrit le 7/12, version 4)
+### M13 · Lundi 7 décembre, 19h30 · Les interviews de Benjamin M. et Samantha (réécrit le 7/12, version 3)
 
 **Objet :** Les témoignages de Benjamin et Samantha
 **Pré-header :** Pour ceux qui les ont ratés vendredi
@@ -564,11 +564,13 @@ Salut {first_name},
 
 Vendredi, pendant le live, je t'ai parlé de deux élèves de l'académie : Benjamin, photographe au Mans, et Samantha, d'Échappe et Belle.
 
-Je leur ai demandé de raconter leur parcours eux-mêmes, avec leurs mots. Leurs deux vidéos sont tout en haut de la page témoignages :
-👉 [Je regarde leurs témoignages](https://temoignages.fineart-academie.com)
+Je leur ai demandé de raconter leur parcours eux-mêmes, avec leurs mots. Si tu n'étais pas là, ou si tu es parti avant, je te remets les deux vidéos ici.
 
-Et si tu veux revoir le live en entier, le replay est toujours là :
-👉 [Je regarde le replay](https://live.benjaminphoto.space/replay/portes-ouvertes)
+**Benjamin** n'avait jamais fait de portrait intime. Il te raconte comment ça s'est passé pour lui (4 min) :
+👉 [Je regarde le témoignage de Benjamin](https://2sackhygyq4pkdy0.public.blob.vercel-storage.com/temoignages/Temoignage_Benjamin_M_Le_Mans_720p.mp4)
+
+**Samantha** raconte son parcours dans l'académie, de ses premières séances à aujourd'hui (3 min) :
+👉 [Je regarde le témoignage de Samantha](https://2sackhygyq4pkdy0.public.blob.vercel-storage.com/temoignages/Temoignage_Samantha_720p.mp4)
 
 Chaque parcours est différent, et je ne vais pas te promettre les mêmes résultats. Mais si tu te demandes ce que ça pourrait donner pour toi, on peut en parler simplement, en appel. Et si tu t'inscris en ce moment, l'audit est offert :
 👉 [Je réserve mon appel](https://app.iclosed.io/e/Klocka/appel)
