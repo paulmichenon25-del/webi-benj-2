@@ -555,43 +555,27 @@ Benjamin
 
 ---
 
-### M13 · Lundi 7 décembre, 19h30 · Preuve : dans leurs mots (réécrit le 7/12 : sans date limite, sans « yeux fermés »)
+### M13 · Lundi 7 décembre, 19h30 · Témoignage de Benjamin M. (réécrit le 7/12, remplace « Dans leurs mots »)
 
-**Objet :** Dans leurs mots
-**Pré-header :** Ce que les élèves m'écrivent, tel quel
+**Objet :** Il s'appelle Benjamin, lui aussi
+**Pré-header :** 2 minutes avec un de mes élèves au Mans
 
 Salut {first_name},
 
-Pas de long discours aujourd'hui. Juste ce que les élèves de l'académie m'ont écrit, tel quel :
+Ce soir, je laisse la parole à un de mes élèves. Il s'appelle Benjamin, comme moi, et il est photographe au Mans.
 
-« Je crois surtout que j'ai gagné 2 ans. »
+Il a appliqué la méthode à la lettre. Après un mois de publication : 435 000 vues et 923 nouveaux abonnés.
 
-« Meilleur investissement que j'ai fait dans une formation. »
+Deux mois après ses débuts : environ 3 millions de vues, 2 975 abonnés, et près de 4 700 € de chiffre d'affaires à venir.
 
-« Ce qui fait vraiment la différence, c'est toi : ta présence, ton suivi. »
-Maëllie, Sinister Elegance (880 € de séances réservées en 24 heures)
+Le message qu'il m'a envoyé quand les demandes ont commencé à arriver : « Je pensais pas que ça irait si vite. »
 
-« Après un an à échanger avec Ben, je n'ai jamais autant progressé. »
-Willpict, Normandie
+Il raconte comment il a signé ses deux premières clientes, en 2 minutes :
+👉 [Je regarde le témoignage de Benjamin](https://temoignages.fineart-academie.com/videos/r00.mp4)
 
-« Meilleur conseil de ma vie. Ça a totalement changé la prise de contact. »
+Reste jusqu'au bout : à la fin, il y a le vocal de Samantha. Je te parle d'elle demain.
 
-« Deux vidéos et j'ai l'impression d'avancer à pas de géant. »
-
-« J'ai des clientes, je suis sur un nuage. »
-
-« Je me sens tellement boostée, fière et émue à la fois. »
-Une élève, deux projets signés pour 1 600 €
-
-« Je pensais pas que ça irait si vite. »
-Benjamin M., Le Mans
-
-Il y a quelques mois, chacun d'eux hésitait exactement comme toi.
-
-Tous ces messages, avec les captures et les vidéos :
-👉 [Je regarde les témoignages](https://temoignages.fineart-academie.com)
-
-Et si tu veux que le prochain message soit le tien, l'audit offert avec l'inscription, c'est en ce moment :
+Si tu veux savoir ce que ça pourrait donner pour toi, on en parle ensemble. L'audit offert avec l'inscription, c'est en ce moment :
 👉 [Je réserve mon appel](https://app.iclosed.io/e/Klocka/appel)
 
 Je te fais des bisous,
@@ -618,7 +602,34 @@ Benjamin
 
 ---
 
-### M14 · Mardi 8 décembre, 19h · J-1 date limite
+### M14 · Mardi 8 décembre, 19h · Témoignage de Samantha (nouveau, remplace « J-1 date limite »)
+
+**Objet :** Elle a refusé un mariage
+**Pré-header :** Le choix de Samantha, en 37 secondes
+
+Salut {first_name},
+
+Hier, je te parlais de Benjamin, au Mans. Aujourd'hui, c'est Samantha, photographe chez Échappe et Belle.
+
+Samantha a fait un choix que beaucoup de photographes n'osent pas faire : elle a refusé un mariage pour un contrat boudoir.
+
+Depuis qu'elle est dans l'académie :
+- près de 8 000 abonnées en 10 jours ;
+- des séances passées de 190 à 350 € ;
+- 2 900 € de chiffre d'affaires en juin.
+
+Elle explique son choix en 37 secondes :
+👉 [Je regarde le témoignage de Samantha](https://temoignages.fineart-academie.com/videos/r01.mp4)
+
+Si toi aussi tu hésites entre ce que tu fais aujourd'hui et le boudoir, c'est exactement ce qu'on regarde ensemble en appel. L'audit offert avec l'inscription, c'est en ce moment :
+👉 [Je réserve mon appel](https://app.iclosed.io/e/Klocka/appel)
+
+Je te fais des bisous,
+Benjamin
+
+---
+
+### Ancien M14 · J-1 date limite (non retenu : plus de date limite)
 
 **Objet :** Demain soir, je ferme
 **Pré-header :** Le bonus et le replay s'arrêtent mercredi à minuit
