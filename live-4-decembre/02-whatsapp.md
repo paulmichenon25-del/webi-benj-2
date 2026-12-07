@@ -272,7 +272,7 @@ Légende : « Un petit mot de Benjamin avant ce soir 🎥 / 20h, en direct sur Y
 ```
 Bonsoir à tous,
 
-Pour ceux qui n'étaient pas là vendredi, ou qui sont partis avant la fin, je vous remets les témoignages de Benjamin et Samantha, racontés par eux-mêmes. Ce sont les deux premières vidéos en haut de la page :
+Pour ceux qui n'étaient pas là vendredi, ou qui sont partis avant la fin, je vous remets les témoignages de Benjamin et Samantha, racontés par eux-mêmes :
 https://temoignages.fineart-academie.com
 
 Et le replay du live, si vous voulez le revoir :
