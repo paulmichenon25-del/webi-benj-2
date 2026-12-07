@@ -155,11 +155,14 @@ Texte sous la vidéo :
 > Ou écrivez-moi directement en privé.
 > Benjamin
 
-### W9 · Lundi 7 décembre, 19h · Vidéo témoignage
+### W9 · Lundi 7 décembre, 18h · Vidéo témoignage (réécrit le 7/12)
 
-> [Extrait de 30 à 60 s d'un témoignage d'élève pendant le live]
-> « Ce qu'elle dit là, c'est exactement pour ça que je fais ce métier. »
-> Le replay complet, jusqu'au [DATE LIMITE] : [LIEN REPLAY]
+Avec une vidéo d'élève envoyée par Benjamin :
+> Je vous partage le parcours de [prénom] 👇 [vidéo]
+> Tous les témoignages : https://temoignages.fineart-academie.com
+> Pour en parler avec moi, l'audit offert avec l'inscription, c'est en ce moment 👉 https://app.iclosed.io/e/Klocka/appel
+
+Sans vidéo : pas de WhatsApp aujourd'hui (le mail M13 suffit).
 
 ### W10 · Mardi 8 décembre, 18h · Vocal
 

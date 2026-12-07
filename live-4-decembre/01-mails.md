@@ -555,7 +555,7 @@ Benjamin
 
 ---
 
-### M13 · Lundi 7 décembre, 19h · Preuve : dans leurs mots
+### M13 · Lundi 7 décembre, 19h30 · Preuve : dans leurs mots (réécrit le 7/12 : sans date limite, sans « yeux fermés »)
 
 **Objet :** Dans leurs mots
 **Pré-header :** Ce que les élèves m'écrivent, tel quel
@@ -586,16 +586,13 @@ Une élève, deux projets signés pour 1 600 €
 « Je pensais pas que ça irait si vite. »
 Benjamin M., Le Mans
 
-« Lancez-vous les yeux fermés. »
-Samantha, Échappe et Belle
-
-Celle de Samantha me fait sourire. Moi, je préfère que tu te lances les yeux grands ouverts : c'est pour ça que je t'ai tout montré vendredi.
+Il y a quelques mois, chacun d'eux hésitait exactement comme toi.
 
 Tous ces messages, avec les captures et les vidéos :
-👉 [Je regarde les témoignages]([LIEN TÉMOIGNAGES])
+👉 [Je regarde les témoignages](https://temoignages.fineart-academie.com)
 
-Et si tu veux que le prochain message soit le tien, il te reste jusqu'au [DATE LIMITE] pour profiter de l'audit offert :
-👉 [Je réserve mon appel]([LIEN APPEL])
+Et si tu veux que le prochain message soit le tien, l'audit offert avec l'inscription, c'est en ce moment :
+👉 [Je réserve mon appel](https://app.iclosed.io/e/Klocka/appel)
 
 Je te fais des bisous,
 Benjamin
