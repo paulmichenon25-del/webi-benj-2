@@ -572,6 +572,9 @@ Je leur ai demandé de raconter leur parcours eux-mêmes, avec leurs mots. Si tu
 **Samantha** raconte son parcours dans l'académie, de ses premières séances à aujourd'hui (3 min) :
 👉 [Je regarde le témoignage de Samantha](https://2sackhygyq4pkdy0.public.blob.vercel-storage.com/temoignages/Temoignage_Samantha_720p.mp4)
 
+Et si tu veux revoir le live en entier, le replay est toujours là :
+👉 [Je regarde le replay](https://live.benjaminphoto.space/replay/portes-ouvertes)
+
 Chaque parcours est différent, et je ne vais pas te promettre les mêmes résultats. Mais si tu te demandes ce que ça pourrait donner pour toi, on peut en parler simplement, en appel. Et si tu t'inscris en ce moment, l'audit est offert :
 👉 [Je réserve mon appel](https://app.iclosed.io/e/Klocka/appel)
 
