@@ -264,3 +264,21 @@ Légende : « Un petit mot de Benjamin avant ce soir 🎥 / 20h, en direct sur Y
 
 ### 20h10 · Retardataires
 > C'est parti, on est en direct ! 🔴 Si vous arrivez maintenant, ce n'est pas trop tard : on commence tout juste la visite de l'académie. 👉 lien
+
+---
+
+### W9 (version finale, lundi 7 décembre, soir) · Les interviews de Benjamin M. et Samantha
+
+```
+Bonsoir à tous,
+
+Pour ceux qui n'étaient pas là vendredi, ou qui sont partis avant la fin, je vous remets les témoignages de Benjamin et Samantha, racontés par eux-mêmes.
+
+Benjamin, photographe au Mans (4 min) :
+https://2sackhygyq4pkdy0.public.blob.vercel-storage.com/temoignages/Temoignage_Benjamin_M_Le_Mans_720p.mp4
+
+Samantha, Échappe et Belle (3 min) :
+https://2sackhygyq4pkdy0.public.blob.vercel-storage.com/temoignages/Temoignage_Samantha_720p.mp4
+
+Si vous avez des questions après les avoir regardés, je suis là.
+```

@@ -555,27 +555,24 @@ Benjamin
 
 ---
 
-### M13 · Lundi 7 décembre, 19h30 · Témoignage de Benjamin M. (réécrit le 7/12, remplace « Dans leurs mots »)
+### M13 · Lundi 7 décembre, 19h30 · Les interviews de Benjamin M. et Samantha (réécrit le 7/12, version 3)
 
-**Objet :** Il s'appelle Benjamin, lui aussi
-**Pré-header :** 2 minutes avec un de mes élèves au Mans
+**Objet :** Les témoignages de Benjamin et Samantha
+**Pré-header :** Pour ceux qui les ont ratés vendredi
 
 Salut {first_name},
 
-Ce soir, je laisse la parole à un de mes élèves. Il s'appelle Benjamin, comme moi, et il est photographe au Mans.
+Vendredi, pendant le live, je t'ai parlé de deux élèves de l'académie : Benjamin, photographe au Mans, et Samantha, d'Échappe et Belle.
 
-Il a appliqué la méthode à la lettre. Après un mois de publication : 435 000 vues et 923 nouveaux abonnés.
+Je leur ai demandé de raconter leur parcours eux-mêmes, avec leurs mots. Si tu n'étais pas là, ou si tu es parti avant, je te remets les deux vidéos ici.
 
-Deux mois après ses débuts : environ 3 millions de vues, 2 975 abonnés, et près de 4 700 € de chiffre d'affaires à venir.
+**Benjamin** n'avait jamais fait de portrait intime. Il te raconte comment ça s'est passé pour lui (4 min) :
+👉 [Je regarde le témoignage de Benjamin](https://2sackhygyq4pkdy0.public.blob.vercel-storage.com/temoignages/Temoignage_Benjamin_M_Le_Mans_720p.mp4)
 
-Le message qu'il m'a envoyé quand les demandes ont commencé à arriver : « Je pensais pas que ça irait si vite. »
+**Samantha** raconte son parcours dans l'académie, de ses premières séances à aujourd'hui (3 min) :
+👉 [Je regarde le témoignage de Samantha](https://2sackhygyq4pkdy0.public.blob.vercel-storage.com/temoignages/Temoignage_Samantha_720p.mp4)
 
-Il raconte comment il a signé ses deux premières clientes, en 2 minutes :
-👉 [Je regarde le témoignage de Benjamin](https://temoignages.fineart-academie.com/videos/r00.mp4)
-
-Reste jusqu'au bout : à la fin, il y a le vocal de Samantha. Je te parle d'elle demain.
-
-Si tu veux savoir ce que ça pourrait donner pour toi, on en parle ensemble. L'audit offert avec l'inscription, c'est en ce moment :
+Chaque parcours est différent, et je ne vais pas te promettre les mêmes résultats. Mais si tu te demandes ce que ça pourrait donner pour toi, on peut en parler simplement, en appel. Et si tu t'inscris en ce moment, l'audit est offert :
 👉 [Je réserve mon appel](https://app.iclosed.io/e/Klocka/appel)
 
 Je te fais des bisous,
@@ -602,7 +599,7 @@ Benjamin
 
 ---
 
-### M14 · Mardi 8 décembre, 19h · Témoignage de Samantha (nouveau, remplace « J-1 date limite »)
+### M14 · Mardi 8 décembre, 19h · Témoignage de Samantha (à revoir : son interview est déjà dans M13)
 
 **Objet :** Elle a refusé un mariage
 **Pré-header :** Le choix de Samantha, en 37 secondes
