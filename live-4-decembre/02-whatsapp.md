@@ -267,18 +267,16 @@ Légende : « Un petit mot de Benjamin avant ce soir 🎥 / 20h, en direct sur Y
 
 ---
 
-### W9 (version finale, lundi 7 décembre, soir) · Les interviews de Benjamin M. et Samantha
+### W9 (version finale, lundi 7 décembre, soir) · Les témoignages de Benjamin M. et Samantha
 
 ```
 Bonsoir à tous,
 
-Pour ceux qui n'étaient pas là vendredi, ou qui sont partis avant la fin, je vous remets les témoignages de Benjamin et Samantha, racontés par eux-mêmes.
+Pour ceux qui n'étaient pas là vendredi, ou qui sont partis avant la fin, je vous remets les témoignages de Benjamin et Samantha, racontés par eux-mêmes. Ce sont les deux premières vidéos en haut de la page :
+https://temoignages.fineart-academie.com
 
-Benjamin, photographe au Mans (4 min) :
-https://2sackhygyq4pkdy0.public.blob.vercel-storage.com/temoignages/Temoignage_Benjamin_M_Le_Mans_720p.mp4
-
-Samantha, Échappe et Belle (3 min) :
-https://2sackhygyq4pkdy0.public.blob.vercel-storage.com/temoignages/Temoignage_Samantha_720p.mp4
+Et le replay du live, si vous voulez le revoir :
+https://live.benjaminphoto.space/replay/portes-ouvertes
 
 Si vous avez des questions après les avoir regardés, je suis là.
 ```
