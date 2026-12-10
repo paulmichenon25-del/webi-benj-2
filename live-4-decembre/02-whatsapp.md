@@ -283,14 +283,16 @@ Si vous avez des questions après les avoir regardés, je suis là.
 
 ---
 
-### W12 · Jeudi 10 décembre, soir · Comment se passe un appel
+### W12 · Jeudi 10 décembre, soir · Il reste encore un peu de temps
 
 ```
 Bonsoir à tous,
 
-Je sais qu'un appel peut faire hésiter, alors voilà comment ça se passe : on parle de votre activité et de ce que vous aimeriez construire, et je vous dis honnêtement si l'académie a du sens pour vous. Si ce n'est pas le bon moment, je vous le dis.
+Petit message pour ceux qui n'ont pas encore eu le temps : il reste encore un peu de temps pour regarder le replay du live et réserver votre appel, et profiter de l'audit offert avec l'inscription.
 
-Pour réserver : https://app.iclosed.io/e/Klocka/appel
+Le replay : https://live.benjaminphoto.space/replay/portes-ouvertes
+
+Réserver votre appel : https://app.iclosed.io/e/Klocka/appel
 
 Vous avez déjà eu votre appel ? Écrivez-moi directement : https://wa.me/33758182973
 ```
