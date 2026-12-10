@@ -280,3 +280,17 @@ https://live.benjaminphoto.space/replay/portes-ouvertes
 
 Si vous avez des questions après les avoir regardés, je suis là.
 ```
+
+---
+
+### W12 · Jeudi 10 décembre, soir · Comment se passe un appel
+
+```
+Bonsoir à tous,
+
+Je sais qu'un appel peut faire hésiter, alors voilà comment ça se passe : on parle de votre activité et de ce que vous aimeriez construire, et je vous dis honnêtement si l'académie a du sens pour vous. Si ce n'est pas le bon moment, je vous le dis.
+
+Pour réserver : https://app.iclosed.io/e/Klocka/appel
+
+Vous avez déjà eu votre appel ? Écrivez-moi directement : https://wa.me/33758182973
+```

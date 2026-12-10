@@ -689,3 +689,32 @@ Benjamin
 Quelle que soit ta décision, merci d'avoir été là cet automne. Et je te souhaite de vivre de ta photo, toute l'année.
 
 Benjamin
+
+---
+
+### M16 · Jeudi 10 décembre, 19h30 · À quoi ressemble un appel avec moi
+
+**Objet :** À quoi ressemble un appel avec moi
+**Pré-header :** Pas de pression, promis
+
+Salut {first_name},
+
+Je sais qu'un appel, ça peut faire hésiter. Alors je préfère te dire simplement comment ça se passe.
+
+On parle de toi : ce que tu fais aujourd'hui en photo, où tu en es, et ce que tu aimerais construire.
+
+Je te dis honnêtement si le boudoir et l'académie ont du sens pour toi. Si ce n'est pas le bon moment, je te le dis aussi.
+
+Et si tu me demandes le prix, je te réponds franchement : ça dépend de ta situation, et le paiement en plusieurs fois est possible.
+
+Si tu t'inscris en ce moment, l'audit est offert : un appel de coaching individuel avec moi pour faire le point sur ton activité.
+👉 [Je réserve mon appel](https://app.iclosed.io/e/Klocka/appel)
+
+Tu as déjà eu un appel avec moi ? Écris-moi directement sur WhatsApp, on reprend là où on s'était arrêtés :
+👉 [M'écrire sur WhatsApp](https://wa.me/33758182973)
+
+Et si tu veux revoir le live avant :
+👉 [Je regarde le replay](https://live.benjaminphoto.space/replay/portes-ouvertes)
+
+Je te fais des bisous,
+Benjamin
