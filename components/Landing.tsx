@@ -17,35 +17,73 @@ import { publicFileExists } from "@/lib/assets";
 import type { Variante } from "@/content/variantes";
 import styles from "@/app/page.module.css";
 
-// Gabarit repris du live de juillet (live.benjaminphoto.space) : pastille « Live offert »,
-// grand visuel avec badge, carte événement, objections, programme par soirée, intervenant,
+// Live de janvier 2027 (9 et 10 janvier, 20h). Gabarit repris des lives de juillet et d'octobre
+// (live.benjaminphoto.space) : pastille « Live offert », grand visuel avec badge, carte événement, objections, programme par soirée, intervenant,
 // FAQ et carte finale. Couleurs : crème, noir, cuivre #BC6C2E sur les détails.
 
 const PHOTO_HERO = "/benjamin-hero.jpg"; // facultative : à défaut, la photo portrait est utilisée
 const PHOTO_PORTRAIT = "/benjamin-portrait.jpg"; // photo fournie par Paul
 
+// Janvier 2027 : l'angle « bonnes résolutions » de la vidéo de Benjamin.
+const RESOLUTIONS = ["Faire plus de sport", "Manger moins de sucre"];
+
 const DOULEURS = [
+  "« Chaque 1er janvier, je me dis : cette année, j'en vis. »",
+  "« Je fais de belles photos, mais je ne sais pas me vendre. »",
   "« Je me brade pour remplir mon agenda. »",
-  "« Je suis en concurrence avec tous les autres photographes boudoir. »",
   "« On compare mes tarifs, on me demande de faire un prix. »",
   "« Mon agenda est plein un mois, vide le suivant. »",
   "« Instagram a encore retiré ma plus belle photo. »",
 ];
 
+type Cible = { id: "debutant" | "photo" | "boudoir"; tag: string; titre: string; texte: string };
+
+const CIBLES: Cible[] = [
+  {
+    id: "debutant",
+    tag: "Tu débutes",
+    titre: "Partir dès le début avec la bonne méthode",
+    texte:
+      "Tu as envie d'accompagner les femmes, les hommes, les couples dans leur bien-être. Même si tu n'as jamais tenu un appareil photo, c'est possible : certains de mes élèves sont partis de zéro.",
+  },
+  {
+    id: "photo",
+    tag: "Tu fais déjà de la photo",
+    titre: "Ajouter le boudoir à ton activité",
+    texte:
+      "Mariage, portrait, grossesse… Le boudoir vient en complément de ce que tu fais déjà. Tes futures clientes sont déjà dans tes contacts, et tu l'intègres sans changer d'image.",
+  },
+  {
+    id: "boudoir",
+    tag: "Tu fais déjà du boudoir",
+    titre: "Enfin percer, et en vivre à plein temps",
+    texte:
+      "Tes clientes repartent ravies, mais ton agenda fait le yoyo et on compare tes tarifs. Il te manque la méthode : ton positionnement, ton contenu, ton prix.",
+  },
+];
+
 const FAQ: { q: string; r: string }[] = [
-  { q: "C'est vraiment gratuit ?", r: "Oui. Deux soirées en direct, sans carte bancaire. Tu t'inscris, tu reçois ton lien par email, tu viens." },
+  { q: "C'est vraiment gratuit ?", r: "Oui. Deux soirées en direct, sans carte bancaire. Tu t'inscris, tu reçois ton lien, tu viens." },
+  {
+    q: "Je dois être là aux deux soirées ?",
+    r: "Oui, si tu peux. Le programme est réparti sur les deux : samedi, les fondations (la méthode, ton offre, tes prix) ; dimanche, tes clientes (ton contenu et la vente de tes séances). Bloque tes deux soirées dès maintenant.",
+  },
   {
     q: "Je ne fais pas encore de boudoir, c'est pour moi ?",
     r: "Oui. Si tu fais du mariage, du portrait ou de la grossesse, tes futures clientes boudoir sont déjà dans tes contacts. Je te montre comment l'intégrer sans changer d'image.",
   },
   {
     q: "Je débute, c'est trop tôt ?",
-    r: "Non, pas du tout. Même si tu n'as jamais tenu un appareil photo de ta vie, si tu as envie de faire du boudoir, c'est possible. Certains photographes que j'accompagne sont partis de là.",
+    r: "Non, pas du tout. Même si tu n'as jamais tenu un appareil photo de ta vie, si tu as envie de faire du boudoir, c'est possible. Certains de mes élèves sont partis de là. Autant poser les bonnes bases dès le début.",
   },
   { q: "Il faut un studio ?", r: "Non. Le boudoir se fait en intérieur, et tu peux commencer sans studio. J'en parle pendant le live." },
   {
-    q: "Je ne peux être là qu'à une soirée ?",
-    r: "Inscris-toi quand même, mais bloque les deux si tu peux. Chaque soir, je fais des annonces et je donne des bonus réservés aux personnes présentes en direct. Ils ne sont pas retransmis ensuite.",
+    q: "C'est technique (lumière, matériel) ?",
+    r: "Non. On ne parle ni de lumière ni de réglages. Ce qui manque à la plupart des photographes, ce n'est pas la technique, c'est une méthode : tes clientes, ton offre, ton prix, ton contenu.",
+  },
+  {
+    q: "Je pourrai poser mes questions ?",
+    r: "Oui. Je fais des questions-réponses en direct pendant le live. Note-les dès maintenant pour ne rien oublier.",
   },
 ];
 
@@ -62,7 +100,7 @@ export function Landing({ variante }: { variante: Variante }) {
         <section id="hero" className={styles.hero}>
           <div className={`conteneur ${styles.heroCentre}`}>
             <p className={styles.eyebrow}>
-              <span className="pulse" aria-hidden="true" /> Live gratuit · 18 & 19 oct. · 20h
+              <span className="pulse" aria-hidden="true" /> Live gratuit · 9 & 10 janv. · 20h
             </p>
 
             <h1 className={variante.id === "c" ? `${styles.h1} ${styles.h1Long}` : styles.h1}>
@@ -77,7 +115,7 @@ export function Landing({ variante }: { variante: Variante }) {
                   {WISTIA_PRESENTATION ? (
                     <WistiaVideo mediaId={WISTIA_PRESENTATION} titre="Le mot de Benjamin" />
                   ) : (
-                    <VideoPresentation src={videoPresentation} poster={posterPresentation} duree="2 min" />
+                    <VideoPresentation src={videoPresentation} poster={posterPresentation} duree="1 min 30" />
                   )}
                 </div>
               )
@@ -112,7 +150,7 @@ export function Landing({ variante }: { variante: Variante }) {
               <li><span className="check">✓</span>La méthode complète</li>
             </ul>
             <p className={styles.signatureHero}>
-              <b>Benjamin Hanachowicz</b> · Photographe boudoir à Roanne
+              <b>Benjamin Hanachowicz</b> · Photographe boudoir depuis plus de 10 ans
             </p>
           </div>
         </section>
@@ -123,13 +161,13 @@ export function Landing({ variante }: { variante: Variante }) {
             <span className={styles.eventBadge}>2 soirées en direct</span>
             <div className={styles.eventDates}>
               <div className={styles.quand}>
-                <span className={styles.quandJour}>18</span>
-                <span className={styles.quandMois}>octobre · dim.</span>
+                <span className={styles.quandJour}>9</span>
+                <span className={styles.quandMois}>janvier · sam.</span>
                 <span className={styles.quandHeure}>20h</span>
               </div>
               <div className={styles.quand}>
-                <span className={styles.quandJour}>19</span>
-                <span className={styles.quandMois}>octobre · lun.</span>
+                <span className={styles.quandJour}>10</span>
+                <span className={styles.quandMois}>janvier · dim.</span>
                 <span className={styles.quandHeure}>20h</span>
               </div>
             </div>
@@ -137,7 +175,7 @@ export function Landing({ variante }: { variante: Variante }) {
               <div><span>Format</span><b>Live en ligne</b></div>
               <div><span>Tarif</span><b>0 € · sans CB</b></div>
               <div><span>En direct avec</span><b>Benjamin Hanachowicz</b></div>
-              <div><span>Pour</span><b>Photographes boudoir et futurs</b></div>
+              <div><span>Pour</span><b>Débutants, photographes, photographes boudoir</b></div>
             </div>
             <BoutonInscription plein>Je réserve ma place <span aria-hidden="true">→</span></BoutonInscription>
             <CompteARebours variante="sombre" />
@@ -145,35 +183,69 @@ export function Landing({ variante }: { variante: Variante }) {
         </div>
 
 
-        {/* ============ POUR QUI ============ */}
+        {/* ============ RÉSOLUTIONS 2027 (accroche de la vidéo) ============ */}
         <section className={`section ${styles.sectionHaute}`}>
+          <div className="conteneur">
+            <div className={styles.resolutions}>
+              <div className={styles.resolutionsTexte}>
+                <span className="surtitre">Tes résolutions 2027</span>
+                <h2>Chaque 1er janvier, <em>la même résolution revient</em></h2>
+                <p>
+                  Si « vivre de la photo boudoir » remonte en haut de ta liste tous les ans, ce n&apos;est pas un
+                  problème de photo. <b>C&apos;est un problème de marketing.</b>
+                </p>
+                <p>
+                  Des photographes qui font des photos incroyables, il y en a plein. Des photographes qui savent se
+                  vendre, beaucoup moins. Bonne nouvelle : ça s&apos;apprend.
+                </p>
+              </div>
+              <div className={styles.liste} aria-label="Ta liste de résolutions 2027">
+                <p className={styles.listeTitre}>Mes résolutions 2027</p>
+                <ul>
+                  {RESOLUTIONS.map((r) => (
+                    <li key={r}>
+                      <span className={styles.case} aria-hidden="true" />
+                      {r}
+                    </li>
+                  ))}
+                  <li className={styles.cochee}>
+                    <span className={styles.case} aria-hidden="true">✓</span>
+                    Vivre de la photo boudoir
+                  </li>
+                </ul>
+                <p className={styles.listeNote}>Celle-là, on la coche ensemble les 9 et 10 janvier.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ============ POUR QUI ============ */}
+        <section className="section section--sable">
           <div className="conteneur">
             <div className="entete-section">
               <span className="surtitre">Pour qui</span>
               <h2>Ces deux soirées sont <em>pour toi si…</em></h2>
-              <p>Tu aimes accompagner les femmes avec bienveillance, pas seulement les photographier.</p>
+              <p>Tu aimes accompagner les gens avec bienveillance, pas seulement les photographier.</p>
             </div>
-            <div className={variante.ciblesAutresDabord ? `${styles.cibles} ${styles.ciblesInverse}` : styles.cibles}>
-              <article className={styles.cible}>
-                <span className={styles.cibleTag}>Tu fais déjà du boudoir</span>
-                <h3>En vivre enfin à plein temps</h3>
-                <p>Tu es en concurrence avec les autres photographes boudoir, on compare tes tarifs, ton agenda fait le yoyo. Il te manque la bonne méthode : ton positionnement, ta stratégie de contenu, ton prix.</p>
-              </article>
-              <article className={styles.cible}>
-                <span className={styles.cibleTag}>Tu fais mariage, portrait, grossesse…</span>
-                <h3>Ajouter la prestation qui te fera vivre toute l&apos;année</h3>
-                <p>Le boudoir vient en complément de ce que tu fais déjà. Tes futures clientes sont déjà dans tes contacts, et tu l&apos;intègres sans changer d&apos;image.</p>
-              </article>
+            <div className={styles.cibles}>
+              {(variante.ciblesAutresDabord
+                ? [CIBLES[1], CIBLES[2], CIBLES[0]]
+                : CIBLES
+              ).map((c) => (
+                <article key={c.id} className={styles.cible}>
+                  <span className={styles.cibleTag}>{c.tag}</span>
+                  <h3>{c.titre}</h3>
+                  <p>{c.texte}</p>
+                </article>
+              ))}
             </div>
-            <p className={styles.debutants}>
-              Tu débutes ? Viens aussi. Même sans avoir jamais tenu un appareil photo, c&apos;est possible.
-            </p>
+            <p className={styles.debutants}>Cette année, c&apos;est la bonne.</p>
           </div>
         </section>
 
         {/* ============ PROGRAMME ============ */}
-        {/* [À CONFIRMER : découpage exact du contenu entre les deux soirées] */}
-        <section className="section section--sable">
+        {/* Découpage annoncé par Benjamin dans sa vidéo : samedi les fondations, dimanche les clientes. */}
+        <section className="section">
           <div className="conteneur">
             <div className="entete-section">
               <span className="surtitre">Le programme</span>
@@ -181,23 +253,23 @@ export function Landing({ variante }: { variante: Variante }) {
             </div>
             <div className={styles.programme}>
               <article className={styles.soiree}>
-                <span className={styles.soireeTag}>Soirée 1 · Dim. 18 octobre · 20h</span>
-                <h3>Créer l&apos;offre boudoir qui te fait vivre toute l&apos;année</h3>
+                <span className={styles.soireeTag}>Soirée 1 · Sam. 9 janvier · 20h</span>
+                <h3>Poser les fondations : la méthode, ton offre, tes prix</h3>
                 <ol>
-                  <li><span>01</span>Pourquoi le boudoir est la prestation qui fait vivre de la photo à plein temps</li>
-                  <li><span>02</span>Construire ton offre premium, que tu fasses déjà du boudoir ou pas encore</li>
-                  <li><span>03</span>Fixer ton prix pour en vivre toute l&apos;année, sans négocier</li>
-                  <li className={styles.bonusLive}><span>+</span>Bonus et annonce réservés aux présents</li>
+                  <li><span>01</span>Pourquoi tant de bons photographes n&apos;en vivent pas, et ce qui change tout</li>
+                  <li><span>02</span>À qui t&apos;adresser : ton positionnement, pour qu&apos;on ne te compare plus aux autres</li>
+                  <li><span>03</span>Construire ton offre premium et fixer le prix qui te fait vivre, sans négocier</li>
+                  <li className={styles.bonusLive}><span>+</span>Surprises et annonce réservées aux présents</li>
                 </ol>
               </article>
               <article className={`${styles.soiree} ${styles.soireeForte}`}>
-                <span className={styles.soireeTag}>Soirée 2 · Lun. 19 octobre · 20h</span>
-                <h3>Trouver tes clientes</h3>
+                <span className={styles.soireeTag}>Soirée 2 · Dim. 10 janvier · 20h</span>
+                <h3>Aller chercher tes clientes : ton contenu, tes ventes</h3>
                 <ol>
                   <li><span>01</span>Où trouver tes clientes boudoir, y compris dans tes contacts actuels</li>
-                  <li><span>02</span>Le message exact à leur envoyer pour qu&apos;elles réservent</li>
-                  <li><span>03</span>Les premières actions à lancer dès le lendemain du live</li>
-                  <li className={styles.bonusLive}><span>+</span>Bonus et annonce réservés aux présents</li>
+                  <li><span>02</span>Le contenu qui attire les bonnes clientes</li>
+                  <li><span>03</span>Comment vendre tes séances, sans te brader</li>
+                  <li className={styles.bonusLive}><span>+</span>Questions-réponses, surprises et annonce réservées aux présents</li>
                 </ol>
               </article>
             </div>
@@ -214,7 +286,10 @@ export function Landing({ variante }: { variante: Variante }) {
                 <span className={styles.cadeauTexte}>{CADEAU_LIVE.texte}</span>
               </div>
             </div>
-            <div className={styles.cadeauxNote} />
+            <p className={styles.eleves}>
+              Les deux soirs, tu découvres aussi <b>le parcours de certains de mes élèves</b> et leurs retours.
+              Sois là aux deux : le programme est réparti sur les deux soirées.
+            </p>
 
             <div className="texte-centre">
               <BoutonInscription>Je réserve ma place <span aria-hidden="true">→</span></BoutonInscription>
@@ -236,8 +311,9 @@ export function Landing({ variante }: { variante: Variante }) {
               <p className={styles.role}>J&apos;anime les deux soirées</p>
               <p className={styles.nom}>Benjamin Hanachowicz</p>
               <p className={styles.ligne}>
-                Photographe boudoir à Roanne. Je vis <b>à 100 % de mes séances</b>, toute l&apos;année. Ce que
-                j&apos;aime dans ce métier : le moment où une femme découvre ses photos et se regarde autrement.
+                Photographe boudoir à Roanne depuis <b>plus de 10 ans</b>. Je vis <b>à 100 % de mes séances</b>,
+                toute l&apos;année, et 5 ou 6 séances par mois suffisent. Ce que j&apos;aime dans ce métier : le
+                moment où quelqu&apos;un découvre ses photos et se regarde autrement.
               </p>
               <span className={styles.tagChiffre}>
                 Une quarantaine de photographes accompagnés dans la FineArt Académie
@@ -284,8 +360,8 @@ export function Landing({ variante }: { variante: Variante }) {
               ))}
             </div>
             <p className={styles.reponse}>
-              Le problème n&apos;est ni ton matériel ni ton œil. C&apos;est l&apos;absence de méthode : <b>un
-              positionnement à toi, une offre premium et une stratégie de contenu</b> qui attire les bonnes clientes.
+              Ce qui te manque, ce n&apos;est ni le talent ni le matériel. C&apos;est une méthode : <b>savoir à qui
+              tu t&apos;adresses, quoi leur proposer, à quel prix, et comment aller chercher tes clientes.</b>
             </p>
           </div>
         </section>
@@ -310,13 +386,13 @@ export function Landing({ variante }: { variante: Variante }) {
                   <li>Une saison chargée, puis des mois creux</li>
                   <li>Des prix tirés vers le bas par la concurrence</li>
                   <li>Des clientes qui comparent et négocient</li>
-                  <li>Un travail à côté pour tenir l&apos;année</li>
+                  <li>La même résolution, chaque 1er janvier</li>
                 </ul>
               </div>
               <div className={styles.comparatifApres}>
                 <span className={styles.comparatifTitre}>Le boudoir, avec la bonne méthode</span>
                 <ul>
-                  <li>Quelques séances par mois suffisent pour vivre confortablement</li>
+                  <li>5 ou 6 séances par mois suffisent pour en vivre confortablement</li>
                   <li>Ton propre positionnement : on ne te compare plus aux autres</li>
                   <li>Ta propre stratégie de contenu, qui attire les bonnes clientes</li>
                   <li>Une offre premium, un prix qui ne se négocie pas, toute l&apos;année</li>
@@ -368,19 +444,25 @@ export function Landing({ variante }: { variante: Variante }) {
               <span className="surtitre">
                 <span className="pulse" aria-hidden="true" /> Dernière étape
               </span>
-              <h2>Dimanche 18 et lundi 19 octobre, 20h. <em>Ta place t&apos;attend.</em></h2>
-              <p>Si tu aimes ce métier, on va passer deux belles soirées. Viens avec tes questions.</p>
+              <h2>Samedi 9 et dimanche 10 janvier, 20h. <em>Cette année, c&apos;est la bonne.</em></h2>
+              <p>
+                Coche enfin la résolution qui revient chaque année. Viens avec tes questions, j&apos;y réponds en
+                direct.
+              </p>
               <CompteARebours variante="blocs" />
               <div className={styles.tableau}>
-                <div><span>Soirée 1</span><b>Dim. 18 oct. · 20h</b></div>
-                <div><span>Soirée 2</span><b>Lun. 19 oct. · 20h</b></div>
+                <div><span>Soirée 1</span><b>Sam. 9 janv. · 20h</b></div>
+                <div><span>Soirée 2</span><b>Dim. 10 janv. · 20h</b></div>
                 <div><span>Format</span><b>Live en ligne</b></div>
                 <div><span>Tarif</span><b>Gratuit</b></div>
               </div>
               <BoutonInscription plein className={styles.boutonFinal}>
                 Je réserve ma place gratuite <span aria-hidden="true">→</span>
               </BoutonInscription>
-              <p className={styles.avertissement}>Chaque soir : bonus et annonces réservés aux personnes présentes en direct. Rien n'est retransmis.</p>
+              <p className={styles.avertissement}>
+                Le programme est réparti sur les deux soirées. Surprises et annonces réservées aux personnes
+                présentes en direct.
+              </p>
               <p className={styles.signature}>Je t&apos;attends. Benjamin</p>
             </div>
           </div>

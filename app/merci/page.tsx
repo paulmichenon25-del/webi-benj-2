@@ -9,17 +9,18 @@ import { POSTER_MERCI, VIDEO_MERCI, WHATSAPP_URL, WISTIA_MERCI } from "@/content
 import styles from "./merci.module.css";
 
 export const metadata: Metadata = {
-  title: "Ta place est réservée · Live boudoir avec Benjamin",
+  title: "Ta place est réservée · Live boudoir avec Benjamin · 9 et 10 janvier",
   robots: { index: false, follow: false },
 };
 
 // Page merci, volontairement simple : vidéo, groupe WhatsApp (la priorité), petite note sur le cadeau,
 // programme, puis agenda et compte à rebours. Un seul bouton WhatsApp, juste sous la vidéo.
 
+// Janvier 2027 : reprend ce que Benjamin dit dans la vidéo de validation.
 const AVANTAGES_GROUPE = [
-  "Tes liens d'accès aux deux soirées",
-  "Les rappels juste avant chaque live",
-  "Les annonces qui ne passent pas par email",
+  "Le lien du live, c'est là que je l'envoie",
+  "Les rappels juste avant chaque soirée",
+  "Des petits bonus d'ici le 9 janvier",
 ];
 
 export default function MerciPage() {
@@ -38,6 +39,7 @@ export default function MerciPage() {
       <main className={styles.page}>
         <header className={`conteneur ${styles.entete}`}>
           <span className="surtitre">Inscription confirmée</span>
+          <p className={styles.felicitations}>Félicitations, je suis ravi de te compter parmi nous.</p>
           <TitreMerci />
           {/* Vidéo Wistia (WISTIA_MERCI) ou, à défaut, /public/benjamin-merci.mp4 ; sinon, pas de bloc. */}
           {(WISTIA_MERCI || video) && (
@@ -45,7 +47,7 @@ export default function MerciPage() {
               {WISTIA_MERCI ? (
                 <WistiaVideo mediaId={WISTIA_MERCI} titre="Un mot de Benjamin" />
               ) : (
-                <VideoPresentation src={video} poster={poster} aFournir="" />
+                <VideoPresentation src={video} poster={poster} duree="30 s" aFournir="" />
               )}
             </div>
           )}
@@ -72,8 +74,7 @@ export default function MerciPage() {
             </svg>
             <span>
               Une petite surprise t&apos;arrive aussi par email dans quelques minutes. Pas reçue ? Regarde dans
-              Promotions ou dans tes spams, et glisse-la dans ta boîte principale : c&apos;est là que t&apos;arrivera
-              ton lien pour le live.
+              Promotions ou dans tes spams, et glisse-la dans ta boîte principale.
             </span>
           </p>
         </header>
@@ -85,34 +86,43 @@ export default function MerciPage() {
               <h2>
                 2 soirées, <em>en direct</em>
               </h2>
+              <p>Sois là aux deux : le programme est réparti sur les deux soirées.</p>
             </div>
             <div className={styles.soirees}>
               <article className={styles.soiree}>
-                <span className={styles.soireeTag}>Soirée 1 · Dim. 18 oct. · 20h</span>
-                <h3>Créer l&apos;offre boudoir qui te fait vivre toute l&apos;année</h3>
-                <p>Pourquoi le boudoir, comment construire ton offre premium, et à quel prix la vendre.</p>
+                <span className={styles.soireeTag}>Soirée 1 · Sam. 9 janv. · 20h</span>
+                <h3>Poser les fondations</h3>
+                <p>La méthode, ton offre et tes prix.</p>
               </article>
               <article className={styles.soiree}>
-                <span className={styles.soireeTag}>Soirée 2 · Lun. 19 oct. · 20h</span>
-                <h3>Trouver tes clientes</h3>
-                <p>Où les trouver, le message exact à leur envoyer pour qu&apos;elles réservent, et tes actions dès le lendemain.</p>
+                <span className={styles.soireeTag}>Soirée 2 · Dim. 10 janv. · 20h</span>
+                <h3>Aller chercher tes clientes</h3>
+                <p>Ton contenu, et comment vendre tes séances.</p>
               </article>
             </div>
             <p className={styles.jusquauBout}>
-              Reste jusqu&apos;au bout, les deux soirs : bonus et annonce réservés aux présents.
+              Reste jusqu&apos;au bout, les deux soirs : surprises et annonces réservées aux présents.
             </p>
+            <div className={styles.questions}>
+              <span className="surtitre">D&apos;ici là</span>
+              <h3>Note tes questions</h3>
+              <p>
+                Je suis sûr que tu en as des tonnes. Écris-les dès maintenant : pendant le live, je fais des
+                questions-réponses en direct.
+              </p>
+            </div>
           </div>
         </section>
 
         <section className={`conteneur ${styles.agendaSection}`}>
-          <h2>Bloque les deux soirs dans ton agenda</h2>
+          <h2>Note les deux soirées dans ton agenda</h2>
           <BoutonsAgenda />
           <div className={styles.reboursCarte}>
             <p className={styles.reboursTitre}>La première soirée commence dans</p>
             <CompteARebours variante="blocs" />
-            <p className={styles.reboursDates}>Dimanche 18 & lundi 19 octobre · 20h · en ligne</p>
+            <p className={styles.reboursDates}>Samedi 9 & dimanche 10 janvier · 20h · en ligne</p>
           </div>
-          <p className={styles.signature}>À dimanche, 20h. Benjamin</p>
+          <p className={styles.signature}>À samedi, 20h. Benjamin</p>
         </section>
       </main>
       <Footer />

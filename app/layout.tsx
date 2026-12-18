@@ -29,12 +29,12 @@ const texte = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
-  title: "Vivre de la photo toute l'année, grâce au boudoir · 2 lives gratuits avec Benjamin",
+  title: "En 2027, vis enfin de la photo boudoir · 2 lives gratuits avec Benjamin",
   description:
-    "Les 18 et 19 octobre à 20h, je te montre en direct comment trouver tes clientes boudoir, construire ton offre et la vendre au bon prix pour en vivre toute l'année.",
+    "Samedi 9 et dimanche 10 janvier à 20h, je te montre en direct la méthode pour savoir à qui t'adresser, quoi proposer, à quel prix, et comment trouver tes clientes boudoir pour en vivre.",
   openGraph: {
-    title: "Vivre de la photo toute l'année, grâce au boudoir",
-    description: "2 soirées de live gratuites avec Benjamin Hanachowicz · 18 et 19 octobre · 20h",
+    title: "En 2027, tu vis enfin de la photo boudoir",
+    description: "2 soirées de live gratuites avec Benjamin Hanachowicz · 9 et 10 janvier · 20h",
     locale: "fr_FR",
     type: "website",
   },
@@ -46,13 +46,16 @@ export const viewport: Viewport = {
   themeColor: "#7e4418",
 };
 
+// Pas de Pixel sur les prévisualisations Vercel : les tests ne faussent pas les stats des pubs.
+const PIXEL_ACTIF = process.env.VERCEL_ENV !== "preview";
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fr" className={`${titre.variable} ${impact.variable} ${texte.variable}`}>
       <body>
-        <MetaPixelNoscript />
+        {PIXEL_ACTIF && <MetaPixelNoscript />}
         {children}
-        <MetaPixel />
+        {PIXEL_ACTIF && <MetaPixel />}
       </body>
     </html>
   );

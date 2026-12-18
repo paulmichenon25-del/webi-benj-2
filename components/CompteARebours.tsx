@@ -13,7 +13,7 @@ function reste(now: number) {
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
-// Compte à rebours jusqu'au dimanche 18 octobre, 20h (Paris).
+// Compte à rebours jusqu'au samedi 9 janvier 2027, 20h (Paris).
 // Rendu vide côté serveur pour éviter un décalage d'hydratation.
 export function CompteARebours({ variante = "ligne" }: { variante?: "ligne" | "blocs" | "sombre" }) {
   const [t, setT] = useState<ReturnType<typeof reste> | null>(null);

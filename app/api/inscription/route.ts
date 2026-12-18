@@ -54,6 +54,13 @@ export async function POST(req: NextRequest) {
   const eventId =
     typeof body.eventId === "string" && /^[A-Za-z0-9-]{8,64}$/.test(body.eventId) ? body.eventId : randomUUID();
 
+  // Prévisualisations Vercel (branches de travail) : on n'envoie rien aux intégrations, pour qu'un test du
+  // formulaire n'inscrive personne au live en cours ni ne déclenche ses emails. Le parcours /merci reste visible.
+  if (process.env.VERCEL_ENV === "preview") {
+    console.info("[inscription] prévisualisation : aucune intégration appelée pour", input.email);
+    return NextResponse.json({ ok: true, eventId, liveUrl: "" });
+  }
+
   if (!webinarJamConfigured() && !leadStoreConfigured() && !systemeIoConfigured()) {
     if (process.env.NODE_ENV === "production") {
       console.error("[inscription] Aucune intégration configurée, inscription perdue :", input.email);

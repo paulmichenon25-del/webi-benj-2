@@ -1,4 +1,4 @@
-# Live boudoir · 18 et 19 octobre 2026
+# Live boudoir · 9 et 10 janvier 2027 (avant : 18 et 19 octobre 2026)
 
 Landing page d'inscription (`/`) et page de remerciement (`/merci`) du webinaire de la FineArt Académie.
 Next.js (App Router), mobile-first, déployable tel quel sur Vercel.

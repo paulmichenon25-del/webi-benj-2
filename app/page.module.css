@@ -385,9 +385,9 @@
   gap: 14px;
 }
 
-@media (min-width: 760px) {
+@media (min-width: 900px) {
   .cibles {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -422,11 +422,111 @@
 }
 
 .debutants {
-  margin: 22px auto 0;
+  margin: 26px auto 0;
   max-width: 560px;
   text-align: center;
-  font-size: 0.95rem;
+  font-family: var(--font-titre), Georgia, serif;
+  font-style: italic;
+  font-size: 1.25rem;
+  color: var(--accent);
+}
+
+/* ---------- Résolutions 2027 ---------- */
+.resolutions {
+  display: grid;
+  gap: 28px;
+  align-items: center;
+}
+
+@media (min-width: 820px) {
+  .resolutions {
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 48px;
+  }
+}
+
+.resolutionsTexte h2 {
+  margin: 14px 0 16px;
+}
+
+.resolutionsTexte p {
+  color: var(--encre-douce);
+}
+
+.liste {
+  position: relative;
+  padding: 26px 24px 22px;
+  border-radius: 18px;
+  background: #fff;
+  border: 1px solid var(--lin);
+  box-shadow: var(--ombre);
+  transform: rotate(-1.2deg);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 43px,
+    rgba(188, 108, 46, 0.14) 43px,
+    rgba(188, 108, 46, 0.14) 44px
+  );
+  background-position: 0 58px;
+}
+
+.listeTitre {
+  margin: 0 0 10px;
+  font-family: var(--font-titre), Georgia, serif;
+  font-style: italic;
+  font-size: 1.35rem;
+}
+
+.liste ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.liste li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  font-size: 1.05rem;
   color: var(--gris);
+}
+
+.case {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--lin);
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 900;
+  color: #fff;
+}
+
+.liste li.cochee {
+  font-weight: 800;
+  color: var(--encre);
+}
+
+.cochee .case {
+  border-color: var(--cuivre);
+  background: var(--cuivre);
+}
+
+.listeNote {
+  margin: 10px 0 0;
+  font-size: 0.92rem;
+  color: var(--accent);
+}
+
+.eleves {
+  margin: 22px auto 0;
+  max-width: 640px;
+  text-align: center;
+  color: var(--encre-douce);
 }
 
 /* ---------- Programme ---------- */

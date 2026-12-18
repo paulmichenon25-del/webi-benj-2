@@ -121,7 +121,7 @@ export function BoutonWhatsApp({ url }: { url: string }) {
       </span>
       <span className={styles.waTexte}>
         <b>Je rejoins le groupe WhatsApp</b>
-        <small>+ recevoir le lien du live</small>
+        <small>c&apos;est là que j&apos;envoie le lien du live</small>
       </span>
       <span className={styles.waFleche} aria-hidden="true">
         →

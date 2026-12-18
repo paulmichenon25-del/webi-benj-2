@@ -31,13 +31,13 @@ test("valide le formulaire", () => {
   assert.deepEqual(Object.keys(ko).sort(), ["email", "prenom", "segment", "telephone"]);
 });
 
-test("agenda : 20h heure de Paris = 18h UTC, les deux soirées", () => {
+test("agenda : 20h heure de Paris (hiver) = 19h UTC, les deux soirées", () => {
   const s1 = getSoiree("1")!;
   const s2 = getSoiree("2")!;
-  assert.match(googleCalendarUrl(s1, ""), /dates=20261018T180000Z%2F20261018T200000Z/);
-  assert.match(googleCalendarUrl(s2, ""), /dates=20261019T180000Z%2F20261019T200000Z/);
-  const ics = buildIcs(s2, "https://event.webinarjam.com/live/abc", new Date("2026-10-01T10:00:00Z"));
-  assert.match(ics, /DTSTART:20261019T180000Z/);
+  assert.match(googleCalendarUrl(s1, ""), /dates=20270109T190000Z%2F20270109T210000Z/);
+  assert.match(googleCalendarUrl(s2, ""), /dates=20270110T190000Z%2F20270110T210000Z/);
+  const ics = buildIcs(s2, "https://event.webinarjam.com/live/abc", new Date("2026-12-20T10:00:00Z"));
+  assert.match(ics, /DTSTART:20270110T190000Z/);
   assert.ok(ics.split("\r\n").every((l) => new TextEncoder().encode(l).length <= 75));
 });
 

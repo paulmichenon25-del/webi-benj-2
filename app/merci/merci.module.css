@@ -394,3 +394,31 @@ a.whatsapp:hover {
     margin-inline: auto;
   }
 }
+
+/* Janvier 2027 : « Note tes questions » (vidéo de validation) */
+.questions {
+  max-width: 640px;
+  margin: 28px auto 0;
+  padding: 22px 22px 20px;
+  border-radius: 18px;
+  background: var(--accent-clair);
+  text-align: center;
+}
+
+.questions h3 {
+  margin: 10px 0 6px;
+  font-family: var(--font-titre), Georgia, serif;
+  font-size: 1.4rem;
+}
+
+.questions p {
+  margin: 0;
+  color: var(--encre-douce);
+}
+
+.felicitations {
+  margin: 12px auto 4px;
+  font-family: var(--font-titre), Georgia, serif;
+  font-style: italic;
+  color: var(--accent);
+}

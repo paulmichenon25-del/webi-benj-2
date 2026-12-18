@@ -104,7 +104,7 @@ export function InscriptionProvider({ children, variante = "" }: { children: Rea
           <h2 id="titre-inscription" className={styles.titre}>
             Réserve ta place
           </h2>
-          <p className={styles.sousTitre}>Les 18 et 19 octobre à 20h, en direct.</p>
+          <p className={styles.sousTitre}>Samedi 9 et dimanche 10 janvier à 20h, en direct.</p>
           <FormulaireInscription />
         </div>
       </dialog>

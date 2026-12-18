@@ -4,10 +4,10 @@
 export type Soiree = {
   id: "1" | "2";
   label: string; // « Soirée 1 »
-  jour: string; // « Dimanche 18 octobre »
-  jourCourt: string; // « Dim. 18 oct. »
-  // Heures en UTC. Le 18 et le 19 octobre 2026, Paris est en heure d'été (UTC+2) :
-  // 20h à Paris = 18h UTC. (Passage à l'heure d'hiver le 25 octobre 2026.)
+  jour: string; // « Samedi 9 janvier »
+  jourCourt: string; // « Sam. 9 janv. »
+  // Heures en UTC. Les 9 et 10 janvier 2027, Paris est en heure d'hiver (UTC+1) :
+  // 20h à Paris = 19h UTC.
   startUtc: string;
   endUtc: string;
   titreAgenda: string;
@@ -18,19 +18,19 @@ export const SOIREES: Soiree[] = [
   {
     id: "1",
     label: "Soirée 1",
-    jour: "Dimanche 18 octobre",
-    jourCourt: "Dim. 18 oct.",
-    startUtc: "2026-10-18T18:00:00Z",
-    endUtc: "2026-10-18T20:00:00Z",
+    jour: "Samedi 9 janvier",
+    jourCourt: "Sam. 9 janv.",
+    startUtc: "2027-01-09T19:00:00Z",
+    endUtc: "2027-01-09T21:00:00Z",
     titreAgenda: "Live boudoir avec Benjamin (soirée 1/2)",
   },
   {
     id: "2",
     label: "Soirée 2",
-    jour: "Lundi 19 octobre",
-    jourCourt: "Lun. 19 oct.",
-    startUtc: "2026-10-19T18:00:00Z",
-    endUtc: "2026-10-19T20:00:00Z",
+    jour: "Dimanche 10 janvier",
+    jourCourt: "Dim. 10 janv.",
+    startUtc: "2027-01-10T19:00:00Z",
+    endUtc: "2027-01-10T21:00:00Z",
     titreAgenda: "Live boudoir avec Benjamin (soirée 2/2)",
   },
 ];
@@ -53,8 +53,8 @@ export function agendaDescription(liveUrl: string, soiree: Soiree): string {
     ? `Ton lien pour rejoindre le live : ${liveUrl}`
     : "Ton lien pour rejoindre le live t'arrive par email.";
   const suite =
-    soiree.id === "1" ? " On se retrouve aussi demain, lundi 19 octobre à 20h, pour la soirée 2." : "";
-  const fin = `Reste jusqu'au bout : bonus et annonces réservés aux personnes présentes en direct, non retransmis.${suite}`;
+    soiree.id === "1" ? " On se retrouve aussi demain, dimanche 10 janvier à 20h, pour la soirée 2." : "";
+  const fin = `Sois là aux deux soirées : le programme est réparti sur les deux, et les surprises sont réservées aux personnes présentes en direct.${suite}`;
   return [
     `${soiree.label} du live gratuit de Benjamin Hanachowicz (FineArt Académie).`,
     "",
@@ -111,7 +111,7 @@ function fold(line: string): string {
 function vevent(soiree: Soiree, liveUrl: string, stamp: string): string[] {
   return [
     "BEGIN:VEVENT",
-    `UID:live-boudoir-2026-10-soiree-${soiree.id}@fineart-academie.com`,
+    `UID:live-boudoir-2027-01-soiree-${soiree.id}@fineart-academie.com`,
     `DTSTAMP:${stamp}`,
     `DTSTART:${toCompactUtc(soiree.startUtc)}`,
     `DTEND:${toCompactUtc(soiree.endUtc)}`,
@@ -140,7 +140,7 @@ export function buildIcs(soirees: Soiree | Soiree[], liveUrl: string, now = new 
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//FineArt Academie//Live boudoir octobre 2026//FR",
+    "PRODID:-//FineArt Academie//Live boudoir janvier 2027//FR",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     ...liste.flatMap((s) => vevent(s, liveUrl, stamp)),

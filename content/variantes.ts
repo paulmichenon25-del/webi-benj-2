@@ -16,16 +16,20 @@ export type Variante = {
   ciblesAutresDabord: boolean; // met le profil « mariage, portrait, grossesse » en premier
 };
 
+// Promesse des pubs de janvier 2027, reprise de la vidéo de Benjamin.
 const LEDE_PUBS =
-  "La méthode pour trouver tes clientes boudoir, construire ton offre premium et savoir à quel prix la vendre pour en vivre.";
+  "La méthode pour savoir à qui t'adresser, quoi proposer, à quel prix, et comment aller chercher tes clientes. Pour enfin en vivre à plein temps.";
+
+const TITRE = "En 2027, tu vis enfin de la photo boudoir.";
+const TITRE_EM = "Je te montre la méthode, en direct.";
 
 export const VARIANTES: Record<VarianteId, Variante> = {
   a: {
     id: "a",
     nom: "A · photo",
     media: "image",
-    titre: "Vivre de la photo toute l'année, grâce au boudoir.",
-    titreEm: "Je te montre comment, en direct.",
+    titre: TITRE,
+    titreEm: TITRE_EM,
     lede: LEDE_PUBS,
     ciblesAutresDabord: false,
   },
@@ -33,8 +37,8 @@ export const VARIANTES: Record<VarianteId, Variante> = {
     id: "b",
     nom: "B · vidéo",
     media: "video",
-    titre: "Vivre de la photo toute l'année, grâce au boudoir.",
-    titreEm: "Je te montre comment, en direct.",
+    titre: TITRE,
+    titreEm: TITRE_EM,
     lede: LEDE_PUBS,
     ciblesAutresDabord: false,
   },
@@ -42,7 +46,7 @@ export const VARIANTES: Record<VarianteId, Variante> = {
     id: "c",
     nom: "C · autres photographes",
     media: "image",
-    titre: "Mariage, portrait, grossesse : le boudoir peut te faire vivre de la photo à plein temps.",
+    titre: "Mariage, portrait, grossesse : en 2027, ajoute le boudoir et vis enfin de la photo toute l'année.",
     titreEm: "Je te montre la méthode, en direct.",
     lede: LEDE_PUBS,
     ciblesAutresDabord: true,
