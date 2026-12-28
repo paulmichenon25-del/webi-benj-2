@@ -33,6 +33,11 @@ async function enregistrerSuivi(id: number, suivi: ContactSystemeIo["suivi"]) {
   }
 }
 
+// Tag du live d'octobre 2026 (« Benj Webi 2 ») : il déclenche les emails aux dates d'octobre.
+// Tant que SYSTEMEIO_TAG_ID vaut encore ce tag, le contact de janvier est bien créé (avec ses UTM)
+// mais sans tag, pour ne pas lui envoyer la séquence d'octobre. À poser à la main ensuite si besoin.
+const TAG_LIVE_OCTOBRE_2026 = "2207966";
+
 export function systemeIoConfigured(): boolean {
   return Boolean(process.env.SYSTEMEIO_API_KEY && process.env.SYSTEMEIO_TAG_ID);
 }
@@ -80,6 +85,12 @@ export async function inscrireDansSystemeIo(c: ContactSystemeIo): Promise<{ ok: 
     // Contact déjà présent (ancien inscrit, cliente…) : on le retrouve pour lui poser le tag.
     if (!id) id = await chercherContact(c.email);
     if (!id) return { ok: false, error: `création du contact impossible (HTTP ${res.status})` };
+
+    if (String(process.env.SYSTEMEIO_TAG_ID).trim() === TAG_LIVE_OCTOBRE_2026) {
+      console.warn("[systeme.io] tag d'octobre encore configuré : contact créé sans tag", c.email);
+      await enregistrerSuivi(id, c.suivi);
+      return { ok: true };
+    }
 
     const tag = await appel(`/contacts/${id}/tags`, {
       method: "POST",
