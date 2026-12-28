@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kit de Tarification Photographe — FineArt Académie</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF; --ink:#1A1A1A; --gold:#C9A84C; --gold-bg:#FFF4E0; --violet:#4F3FA0; --violet-bg:#F0EEFF;
+  --green:#2E8B57; --green-bg:#E6F2EC; --green-ink:#1A6B4A; --dark:#1A1A1A; --input-bg:#FFFDF7; --border:#E2DDD7;
+  --muted:#6B6B6B; --orange:#D9822B; --red:#C0392B;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans','Inter',system-ui,-apple-system,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.site{padding:40px 0 20px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold)}
+header.site h1{font-size:clamp(28px,4vw,42px);font-weight:800;letter-spacing:-0.5px;margin:6px 0 4px;line-height:1.1}
+header.site p{margin:0;color:var(--muted)}
+nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--border);z-index:20}
+nav.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.tabs .wrap::-webkit-scrollbar{display:none}
+nav.tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:14px 14px;font:inherit;font-weight:500;color:var(--muted);cursor:pointer;white-space:nowrap;margin-bottom:-1px}
+nav.tabs button[aria-selected="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--gold)}
+nav.tabs button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+main{padding:28px 0 60px}
+section.tab{display:none}
+section.tab.active{display:block}
+.section{margin-bottom:40px}
+.stitle h2{font-size:22px;font-weight:800;margin:0 0 6px;letter-spacing:-0.3px}
+.stitle .rule{width:48px;height:2px;background:var(--gold);margin:8px 0 10px}
+.stitle p{margin:0 0 18px;color:var(--muted);max-width:70ch}
+.card{background:#fff;border:1px solid var(--border);border-radius:8px;padding:20px}
+.dark{background:var(--dark);color:#fff;border-radius:8px;padding:28px 24px}
+.callout{border-left:4px solid;border-radius:0 8px 8px 0;padding:14px 18px;margin-top:16px}
+.callout.gold{border-color:var(--gold);background:var(--gold-bg)}
+.callout.green{border-color:var(--green);background:var(--green-bg)}
+.callout.grey{border-color:var(--gold);background:#F5F3F0;font-style:italic}
+.callout p{margin:0}
+.callout p + p{margin-top:6px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:720px){.g2,.g3,.g4{grid-template-columns:1fr}}
+label.lbl{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
+.field{position:relative}
+.num{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;background:var(--input-bg);color:var(--ink)}
+.num:focus{outline:2px solid var(--gold);outline-offset:0;border-color:var(--gold)}
+.field.suffix .num{padding-right:38px}
+.field .sfx{position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:14px;pointer-events:none}
+.field.suffix .num::-webkit-outer-spin-button,.field.suffix .num::-webkit-inner-spin-button{margin-right:0}
+select.num{appearance:auto}
+textarea.num{min-height:150px;resize:vertical;line-height:1.5}
+.note{font-size:12px;color:var(--muted);margin-top:6px}
+.tip{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:var(--gold);color:#fff;font-size:10px;font-weight:700;margin-left:6px;cursor:help;position:relative;vertical-align:middle}
+.tip span{display:none;position:absolute;left:50%;bottom:24px;transform:translateX(-50%);background:var(--dark);color:#fff;font-size:12px;font-weight:400;padding:8px 10px;border-radius:6px;width:240px;line-height:1.4;z-index:5;text-align:left}
+.tip:hover span,.tip:focus span{display:block}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--border)}
+th{font-weight:600;font-size:12px;color:var(--muted)}
+td.r,th.r{text-align:right}
+.dark table th{color:rgba(255,255,255,.55);border-color:rgba(255,255,255,.12)}
+.dark table td{border-color:rgba(255,255,255,.12)}
+.dark .num{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff;width:100px;text-align:right}
+.dark .num:focus{outline-color:var(--gold)}
+.est{color:var(--gold);white-space:nowrap}
+tr.total td{background:var(--gold);color:var(--dark);font-weight:700;border:0}
+.dark tr.total td{color:var(--dark)}
+.metric{border:1px solid var(--border);border-radius:8px;padding:18px 20px;background:#fff}
+.metric .k{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted);font-weight:600}
+.metric .v{font-size:26px;font-weight:800;margin-top:6px;letter-spacing:-0.5px}
+.metric.dark{background:var(--dark);color:#fff;border-color:var(--dark)}
+.metric.dark .k{color:rgba(255,255,255,.55)}
+.metric .v.gold{color:var(--gold)}.metric .v.violet{color:var(--violet)}.metric .v.green{color:var(--green)}.metric .v.orange{color:var(--orange)}.metric .v.red{color:var(--red)}
+.dark .metric{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+.dark .metric .k{color:rgba(255,255,255,.55)}
+.step{border:1px solid var(--border);border-radius:8px;padding:16px 18px;background:#fff}
+.step .badge{display:inline-block;background:var(--gold);color:var(--dark);font-size:10px;font-weight:700;letter-spacing:1.5px;padding:3px 8px;border-radius:4px}
+.step .t{font-size:12px;color:var(--muted);margin:10px 0 4px}
+.step .v{font-size:20px;font-weight:800}
+.row{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid var(--border);font-size:14px}
+.row:last-child{border-bottom:0}
+.row span:first-child{color:var(--muted)}
+.row b{font-weight:700;white-space:nowrap}
+.row.sum{border-top:2px solid var(--ink);border-bottom:0;margin-top:4px;padding-top:10px}
+.row.sum span:first-child{color:var(--ink);font-weight:700}
+.dark .row{border-color:rgba(255,255,255,.12)}
+.dark .row span:first-child{color:rgba(255,255,255,.6)}
+.big{font-size:clamp(44px,7vw,64px);font-weight:800;letter-spacing:-1.5px;line-height:1;margin:8px 0 6px}
+.center{text-align:center}
+.mt{margin-top:16px}.mt2{margin-top:24px}
+.formule{border:1px solid var(--border);border-radius:8px;padding:20px;background:#fff;position:relative}
+.formule.ess{border:2px solid var(--violet)}
+.formule .pill{position:absolute;top:-11px;left:16px;background:var(--violet);color:#fff;font-size:11px;font-weight:700;padding:3px 10px;border-radius:12px}
+.formule h3{margin:0 0 12px;font-size:16px;font-weight:700}
+.preview h3{margin:0;font-size:13px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:1.2px}
+.preview .price{font-size:40px;font-weight:800;letter-spacing:-1px;margin:6px 0 12px}
+.preview.ess .price{color:var(--violet)}
+.preview ul{list-style:none;margin:0;padding:0}
+.preview li{padding:6px 0;border-bottom:1px solid var(--border);font-size:14px;display:flex;gap:10px}
+.preview li:last-child{border-bottom:0}
+.preview li::before{content:"✓";color:var(--green);font-weight:700}
+.preview.ess li::before{color:var(--violet)}
+.proj tr.mine td{background:var(--green-bg);color:var(--green-ink);font-weight:700}
+.proj tr.near td{background:var(--violet-bg);color:var(--violet);font-weight:700}
+.status{border-radius:8px;padding:22px 24px;color:#fff}
+.status.ok{background:var(--green)}.status.mid{background:var(--orange)}.status.ko{background:var(--red)}
+.status .k{font-size:12px;opacity:.85;text-transform:uppercase;letter-spacing:1.2px;font-weight:600}
+.status .v{font-size:28px;font-weight:800;margin-top:4px}
+.status .s{margin-top:6px;font-size:14px;opacity:.9}
+.tbl-wrap{overflow-x:auto}
+.btn-print{display:block;width:100%;background:#000;color:#fff;border:0;border-radius:8px;padding:16px;font:inherit;font-size:16px;font-weight:700;cursor:pointer;margin-top:20px}
+.btn-print:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.xs{font-size:12px;color:var(--muted);line-height:1.6}
+footer.site{border-top:1px solid var(--border);background:var(--dark);color:rgba(255,255,255,.6);font-size:12px;padding:24px 0;text-align:center}
+@media print{
+  nav.tabs,footer.site,.btn-print,header.site p{display:none!important}
+  section.tab{display:none!important}
+  section.tab#tab-synthese{display:block!important}
+  body{font-size:12px}
+  .metric .v{font-size:20px}
+  .num{border:1px solid #999;background:#fff}
+}
+@media (prefers-reduced-motion:no-preference){nav.tabs button{transition:color .15s}}
+</style>
+</head>
+<body>
+
+<header class="site"><div class="wrap">
+  <div class="eyebrow">FineArt Académie</div>
+  <h1>Kit de Tarification Photographe</h1>
+  <p>Calcule ton prix plancher, projette tes revenus, construis tes formules et vérifie ta rentabilité — tout se met à jour en temps réel.</p>
+</div></header>
+
+<nav class="tabs" role="tablist"><div class="wrap">
+  <button role="tab" aria-selected="true" data-tab="plancher">Prix Plancher</button>
+  <button role="tab" aria-selected="false" data-tab="projections">Projections</button>
+  <button role="tab" aria-selected="false" data-tab="formules">Mes 3 Formules</button>
+  <button role="tab" aria-selected="false" data-tab="rentabilite">Rentabilité</button>
+  <button role="tab" aria-selected="false" data-tab="synthese">Ma Fiche Synthèse</button>
+</div></nav>
+
+<main class="wrap">
+
+<!-- ================= ONGLET 1 ================= -->
+<section class="tab active" id="tab-plancher">
+
+  <div class="section dark center">
+    <div class="eyebrow">01 · Identifier ses vrais coûts</div>
+    <h2 style="font-size:24px;font-weight:800;margin:8px 0 6px">Combien de temps te coûte vraiment une séance ?</h2>
+    <p style="color:rgba(255,255,255,.65);max-width:60ch;margin:0 auto 22px">La sous-facturation vient presque toujours d'une erreur de calcul : on compte la séance, jamais tout ce qu'il y a autour.</p>
+    <div class="tbl-wrap" style="text-align:left">
+    <table>
+      <thead><tr><th>Poste</th><th class="r">Durée estimée</th><th class="r">Mon temps réel (min)</th></tr></thead>
+      <tbody id="timeTable"></tbody>
+    </table>
+    </div>
+    <div class="grid g2 mt2" style="text-align:left">
+      <div class="metric"><div class="k">Temps total / séance</div><div class="v gold" id="o_totalTime"></div></div>
+      <div class="metric"><div class="k">Taux horaire réel</div><div class="v gold" id="o_tauxHoraire"></div></div>
+    </div>
+    <div id="o_calloutTaux" style="text-align:left;color:var(--ink)"></div>
+  </div>
+
+  <div class="section">
+    <div class="stitle"><h2>Objectifs &amp; charges auto-entrepreneur</h2><div class="rule"></div><p>Ce que tu veux gagner, combien de séances tu peux réellement assurer, et ce que l'URSSAF prélève.</p></div>
+    <div class="grid g2">
+      <div><label class="lbl" for="revenuNet">Revenu net souhaité par mois</label><div class="field suffix"><input class="num" type="number" id="revenuNet" data-key="revenuNet" min="0" step="50"><span class="sfx">€</span></div></div>
+      <div><label class="lbl" for="seances">Séances par mois</label><div class="field"><input class="num" type="number" id="seances" data-key="seances" min="1" step="1"></div><div class="note">Maximum recommandé : 7 à 8</div></div>
+    </div>
+    <div class="grid g3 mt">
+      <div><label class="lbl" for="tauxCotis">Cotisations URSSAF<span class="tip" tabindex="0">?<span>Taux de cotisations sociales micro-entrepreneur pour les prestations de services (BNC). À vérifier sur ton attestation URSSAF.</span></span></label><div class="field suffix"><input class="num" type="number" id="tauxCotis" data-key="tauxCotis" min="0" step="0.1"><span class="sfx">%</span></div></div>
+      <div><label class="lbl" for="tauxImpot">Versement libératoire<span class="tip" tabindex="0">?<span>Impôt sur le revenu prélevé directement sur ton chiffre d'affaires si tu as opté pour le versement libératoire. Mets 0 si tu déclares classiquement.</span></span></label><div class="field suffix"><input class="num" type="number" id="tauxImpot" data-key="tauxImpot" min="0" step="0.1"><span class="sfx">%</span></div></div>
+      <div><label class="lbl" for="tauxCfp">CFP<span class="tip" tabindex="0">?<span>Contribution à la formation professionnelle, prélevée avec les cotisations.</span></span></label><div class="field suffix"><input class="num" type="number" id="tauxCfp" data-key="tauxCfp" min="0" step="0.1"><span class="sfx">%</span></div></div>
+    </div>
+    <div class="card mt">
+      <div class="row"><span>Total prélèvements AE</span><b><span id="o_tauxTotal"></span> % du CA</b></div>
+      <div class="note" id="o_sur100"></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="stitle"><h2>Charges fixes mensuelles</h2><div class="rule"></div><p>Tout ce que tu paies chaque mois, que tu shootes ou non.</p></div>
+    <div class="grid g2" id="chargesGrid"></div>
+    <div class="card mt"><div class="row"><span>Total charges fixes</span><b id="o_chargesFixes"></b></div></div>
+  </div>
+
+  <div class="section">
+    <div class="stitle"><h2>Calcul en cascade</h2><div class="rule"></div><p>Du revenu net que tu veux au chiffre d'affaires que tu dois encaisser.</p></div>
+    <div class="grid g4">
+      <div class="step"><span class="badge">ÉTAPE 1</span><div class="t">Taux total AE</div><div class="v"><span id="o_s1"></span> %</div></div>
+      <div class="step"><span class="badge">ÉTAPE 2</span><div class="t">Coefficient (1 ÷ (1 − taux))</div><div class="v" id="o_s2"></div></div>
+      <div class="step"><span class="badge">ÉTAPE 3</span><div class="t">CA brut (revenu × coef)</div><div class="v" id="o_s3"></div></div>
+      <div class="step"><span class="badge">ÉTAPE 4</span><div class="t">CA total (+ charges fixes)</div><div class="v" id="o_s4"></div></div>
+    </div>
+    <div class="card mt">
+      <div class="row"><span>Cotisations URSSAF / mois</span><b id="o_cotisMois"></b></div>
+      <div class="row"><span>Versement libératoire / mois</span><b id="o_impotMois"></b></div>
+      <div class="row"><span>CFP / mois</span><b id="o_cfpMois"></b></div>
+      <div class="row sum"><span>Total prélèvements / mois</span><b id="o_prelevTotal"></b></div>
+    </div>
+    <div class="dark center mt2">
+      <div class="eyebrow">Ton prix plancher par séance</div>
+      <div class="big" id="o_prixPlancher"></div>
+      <div style="color:rgba(255,255,255,.6);font-size:14px">En dessous de ce prix, tu n'atteins pas ton revenu net cible.</div>
+    </div>
+    <div class="callout gold">
+      <p style="font-weight:700;margin-bottom:8px">Ce que contient chaque séance à ce prix</p>
+      <div class="row"><span>Charges fixes</span><b id="o_d1"></b></div>
+      <div class="row"><span>Cotisations URSSAF</span><b id="o_d2"></b></div>
+      <div class="row"><span>Versement libératoire</span><b id="o_d3"></b></div>
+      <div class="row"><span>CFP</span><b id="o_d4"></b></div>
+      <div class="row"><span>Ton revenu net</span><b id="o_d5"></b></div>
+      <div class="row sum"><span>= Prix plancher</span><b id="o_d6"></b></div>
+    </div>
+    <p class="note" style="font-style:italic;margin-top:12px">Les taux URSSAF évoluent régulièrement : vérifie-les chaque année sur ton espace autoentrepreneur.urssaf.fr et mets-les à jour ici.</p>
+    <div id="o_calloutSeuil"></div>
+    <div id="o_calloutOk"></div>
+  </div>
+
+  <div class="section">
+    <div class="stitle"><h2>TVA</h2><div class="rule"></div><p>Franchise en base ou assujettissement : l'impact sur ton prix client et ta trésorerie.</p></div>
+    <div class="grid g3">
+      <div><label class="lbl" for="tauxTVA">Taux de TVA</label><div class="field suffix"><input class="num" type="number" id="tauxTVA" data-key="tauxTVA" min="0" step="0.1"><span class="sfx">%</span></div></div>
+      <div><label class="lbl" for="seuilFranchise">Seuil de franchise annuel</label><div class="field suffix"><input class="num" type="number" id="seuilFranchise" data-key="seuilFranchise" min="0" step="100"><span class="sfx">€</span></div></div>
+      <div><label class="lbl" for="regimeTVA">Mon régime</label><select class="num" id="regimeTVA" data-key="regimeTVA"><option value="franchise">Franchise en base (pas de TVA)</option><option value="assujetti">Assujetti à la TVA</option></select></div>
+    </div>
+    <div id="o_tvaBlock"></div>
+    <div class="card mt2">
+      <p style="margin:0 0 10px;font-weight:700">Comparatif franchise vs assujetti (sur le prix plancher)</p>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th></th><th class="r">Franchise</th><th class="r">Assujetti</th></tr></thead>
+        <tbody id="o_tvaCompare"></tbody>
+      </table></div>
+    </div>
+    <p class="note" style="font-style:italic;margin-top:12px">Le passage à la TVA se décide avec ton comptable : au-delà du seuil, l'assujettissement devient obligatoire, et la TVA récupérable sur tes achats (matériel, logiciels) peut compenser une partie de la hausse du prix client.</p>
+  </div>
+</section>
+
+<!-- ================= ONGLET 2 ================= -->
+<section class="tab" id="tab-projections">
+  <div class="section">
+    <div class="stitle"><h2>Projections de revenus</h2><div class="rule"></div><p>Ce qu'il te reste net (après 22 % de prélèvements) selon ton tarif et ton volume mensuel.</p></div>
+    <div style="max-width:320px"><label class="lbl" for="tarifSim">Mon tarif à simuler (€)</label><div class="field suffix"><input class="num" type="number" id="tarifSim" data-key="tarifSim" min="0" step="50"><span class="sfx">€</span></div></div>
+    <div class="card mt proj"><div class="tbl-wrap"><table>
+      <thead><tr><th>Tarif</th><th class="r">3 séances/mois</th><th class="r">5 séances/mois</th><th class="r">7 séances/mois</th><th class="r">10 séances/mois</th></tr></thead>
+      <tbody id="o_projTable"></tbody>
+    </table></div></div>
+    <div id="o_projCallout"></div>
+  </div>
+</section>
+
+<!-- ================= ONGLET 3 ================= -->
+<section class="tab" id="tab-formules">
+  <div class="section">
+    <div class="stitle"><h2>Mes 3 formules</h2><div class="rule"></div><p>Trois offres, une seule que tu veux vendre. La Signature ancre le prix haut, la Découverte rassure, l'Essentielle devient l'évidence.</p></div>
+    <div class="grid g3" style="margin-top:14px">
+      <div class="formule"><h3>Signature</h3>
+        <label class="lbl" for="signatureTarif">Tarif</label><div class="field suffix"><input class="num" type="number" id="signatureTarif" data-key="signatureTarif" min="0" step="50"><span class="sfx">€</span></div>
+        <label class="lbl mt" for="signaturePrest" style="margin-top:12px">Prestations (une par ligne)</label><textarea class="num" id="signaturePrest" data-key="signaturePrest"></textarea></div>
+      <div class="formule ess"><span class="pill">La plus choisie</span><h3>Essentielle</h3>
+        <label class="lbl" for="essentielleTarif">Tarif</label><div class="field suffix"><input class="num" type="number" id="essentielleTarif" data-key="essentielleTarif" min="0" step="50"><span class="sfx">€</span></div>
+        <label class="lbl" for="essentiellePrest" style="margin-top:12px">Prestations (une par ligne)</label><textarea class="num" id="essentiellePrest" data-key="essentiellePrest"></textarea></div>
+      <div class="formule"><h3>Découverte</h3>
+        <label class="lbl" for="decouverteTarif">Tarif</label><div class="field suffix"><input class="num" type="number" id="decouverteTarif" data-key="decouverteTarif" min="0" step="50"><span class="sfx">€</span></div>
+        <label class="lbl" for="decouvertePrest" style="margin-top:12px">Prestations (une par ligne)</label><textarea class="num" id="decouvertePrest" data-key="decouvertePrest"></textarea></div>
+    </div>
+    <div class="stitle mt2"><h2>Aperçu client</h2><div class="rule"></div></div>
+    <div class="grid g3" id="o_previews"></div>
+    <div class="grid g2 mt2">
+      <div><label class="lbl" for="acomptePct">Acompte à la réservation</label><select class="num" id="acomptePct" data-key="acomptePct"><option value="30">30 %</option><option value="40">40 %</option><option value="50">50 %</option></select></div>
+      <div class="metric" style="align-self:end"><div class="k">Acompte Essentielle</div><div class="v green" id="o_acompte"></div></div>
+    </div>
+    <div class="callout gold"><p style="font-weight:700">Règle d'or</p><p>Tu ne fais jamais de réduction sur une formule. Si une cliente n'a pas le budget, tu la fais descendre d'une formule — tu ne baisses pas ton prix. Une remise dévalorise ton travail et t'oblige à la refaire pour la suivante.</p></div>
+  </div>
+</section>
+
+<!-- ================= ONGLET 4 ================= -->
+<section class="tab" id="tab-rentabilite">
+  <div class="section">
+    <div class="stitle"><h2>Rentabilité réelle</h2><div class="rule"></div><p>Ce qu'il te reste vraiment par séance, par mois et par an, une fois tout payé.</p></div>
+    <div class="grid g4">
+      <div><label class="lbl" for="sourcePrix">Prix facturé</label><select class="num" id="sourcePrix" data-key="sourcePrix"><option value="signature">Formule Signature</option><option value="essentielle">Formule Essentielle</option><option value="decouverte">Formule Découverte</option><option value="custom">Autre montant</option></select></div>
+      <div id="customWrap"><label class="lbl" for="prixCustom">Montant personnalisé</label><div class="field suffix"><input class="num" type="number" id="prixCustom" data-key="prixCustom" min="0" step="50"><span class="sfx">€</span></div></div>
+      <div><label class="lbl" for="chargesVarSeance">Charges variables / séance</label><div class="field suffix"><input class="num" type="number" id="chargesVarSeance" data-key="chargesVarSeance" min="0" step="5"><span class="sfx">€</span></div><div class="note">Tirages, essence, assistante, accessoires…</div></div>
+      <div><label class="lbl" for="smicHoraire">SMIC horaire brut</label><div class="field suffix"><input class="num" type="number" id="smicHoraire" data-key="smicHoraire" min="0" step="0.01"><span class="sfx">€</span></div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="stitle"><h2>Temps réel par séance</h2><div class="rule"></div><p>Repris de l'onglet Prix Plancher.</p></div>
+    <div class="card"><div class="tbl-wrap"><table><thead><tr><th>Poste</th><th class="r">Minutes</th></tr></thead><tbody id="o_timeReadonly"></tbody></table></div></div>
+  </div>
+
+  <div class="section">
+    <div class="stitle"><h2>Coûts et marge</h2><div class="rule"></div></div>
+    <div class="card" id="o_coutsCard"></div>
+    <div class="grid g3 mt">
+      <div class="metric"><div class="k">Marge / séance</div><div class="v" id="o_margeSeance"></div></div>
+      <div class="metric"><div class="k">Marge / mois</div><div class="v" id="o_margeMois"></div></div>
+      <div class="metric dark"><div class="k">Marge / an</div><div class="v" id="o_margeAn"></div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="stitle"><h2>Taux horaire réel vs SMIC</h2><div class="rule"></div><p>Ta marge par séance rapportée au temps réellement passé.</p></div>
+    <div id="o_smicBlock"></div>
+  </div>
+
+  <div class="section">
+    <div class="stitle"><h2>Simulation résistance</h2><div class="rule"></div><p>Si tu perds 2 séances sur l'année, que devient ta marge ?</p></div>
+    <div class="grid g3">
+      <div class="metric"><div class="k">Volume actuel</div><div class="v" id="o_volAn"></div></div>
+      <div class="metric"><div class="k">Marge à −2 séances / an</div><div class="v" id="o_margeRes"></div></div>
+      <div class="metric"><div class="k">Perte</div><div class="v red" id="o_perte"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ONGLET 5 ================= -->
+<section class="tab" id="tab-synthese">
+  <div class="section">
+    <div class="stitle"><h2>Ma fiche synthèse</h2><div class="rule"></div><p>Tout ton système tarifaire sur une page, à imprimer et garder sous les yeux.</p></div>
+    <div class="grid g3">
+      <div class="metric"><div class="k">Prix plancher</div><div class="v" id="s_plancher"></div></div>
+      <div class="metric"><div class="k">Séances / mois</div><div class="v" id="s_seances"></div></div>
+      <div class="metric"><div class="k">Revenu net cible</div><div class="v" id="s_revenu"></div></div>
+      <div class="metric"><div class="k">CA mensuel à réaliser</div><div class="v" id="s_ca"></div></div>
+      <div class="metric"><div class="k">Prélèvements AE / mois</div><div class="v orange" id="s_prelev"></div></div>
+      <div class="metric"><div class="k">Formule Signature</div><div class="v" id="s_sig"></div></div>
+      <div class="metric"><div class="k">Formule Essentielle</div><div class="v violet" id="s_ess"></div></div>
+      <div class="metric"><div class="k">Formule Découverte</div><div class="v" id="s_dec"></div></div>
+      <div class="metric"><div class="k">Acompte Essentielle</div><div class="v green" id="s_acompte"></div></div>
+    </div>
+    <p class="xs mt" id="s_decomp"></p>
+    <div class="grid g2 mt2">
+      <div><label class="lbl" for="prochainTarif">Mon prochain tarif Essentielle</label><div class="field suffix"><input class="num" type="number" id="prochainTarif" data-key="prochainTarif" min="0" step="50"><span class="sfx">€</span></div></div>
+      <div><label class="lbl" for="datePrevu">Date prévue de mise en place</label><input class="num" type="date" id="datePrevu" data-key="datePrevu"></div>
+    </div>
+    <button class="btn-print" id="btnPrint" type="button">Imprimer ma fiche</button>
+    <div class="callout grey mt2"><p>« Le prix n'est jamais le problème. Le problème, c'est la valeur que tu n'as pas encore montrée. »</p></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site"><div class="wrap">© 2027 FineArt Académie · Benjamin Hanachowicz — Offert avec le Plan boudoir 2027</div></footer>
+
+<script>
+(function(){
+  const TIMES = [
+    ['gestion','Prospection / gestion demande + appel découverte','45 min',45],
+    ['preparation','Préparation (questionnaire, échanges)','30 min',30],
+    ['trajet','Trajet aller-retour','30 min',30],
+    ['seance','La séance','90–120 min',105],
+    ['selection','Sélection et tri des images','10 min',10],
+    ['retouche','Retouche photo','25–60 min',40],
+    ['livraison','Livraison + suivi','30 min',30],
+    ['compta','Comptabilité / administratif','15 min',15],
+  ];
+  const CHARGES = [
+    ['materiel','Matériel (amortissement)',80],['logiciels','Logiciels',30],['siteWeb','Site web',20],['assurance','Assurance',30],
+    ['formation','Formation',20],['communication','Communication / pub',50],['loyer','Loyer studio',0],['autres','Autres',50],
+  ];
+
+  const S = {
+    time:{}, charges:{},
+    revenuNet:2000, seances:6, tauxCotis:22.0, tauxImpot:2.2, tauxCfp:0.2,
+    tarifSim:700,
+    signatureTarif:1200, signaturePrest:"Séance guidée complète\n20 photos retouchées\n2 tenues ou ambiances\nAlbum imprimé 30 pages\n2 tirages 30x45 encadrés\nSession de sélection en présentiel",
+    essentielleTarif:700, essentiellePrest:"Séance guidée\n15 photos retouchées\n2 tenues ou ambiances\nGalerie numérique HD\n1 tirage 20x30 offert",
+    decouverteTarif:400, decouvertePrest:"Séance guidée\n5 photos retouchées\nGalerie numérique HD\n50 € / photo supplémentaire",
+    acomptePct:50,
+    tauxTVA:20, seuilFranchise:41700, regimeTVA:'franchise',
+    sourcePrix:'essentielle', prixCustom:700, chargesVarSeance:40, smicHoraire:11.88,
+    prochainTarif:0, datePrevu:''
+  };
+  TIMES.forEach(t=>S.time[t[0]]=t[3]);
+  CHARGES.forEach(c=>S.charges[c[0]]=c[2]);
+
+  const fmt = new Intl.NumberFormat('fr-FR',{maximumFractionDigits:0});
+  const eur = n => fmt.format(Math.round(n||0)) + ' €';
+  const num = (n,d=1) => new Intl.NumberFormat('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d}).format(n||0);
+  const hm = m => { const h=Math.floor(m/60), r=Math.round(m%60); return h>0 ? `${h}h ${r}min` : `${r}min`; };
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+  // ---------- build static inputs ----------
+  $('timeTable').innerHTML = TIMES.map(t=>`<tr><td>${t[1]}</td><td class="r est">${t[2]}</td><td class="r"><input class="num" type="number" min="0" step="5" data-time="${t[0]}" value="${t[3]}"></td></tr>`).join('') +
+    `<tr class="total"><td>TOTAL</td><td></td><td class="r" id="o_totalRow"></td></tr>`;
+  $('chargesGrid').innerHTML = CHARGES.map(c=>`<div><label class="lbl" for="ch_${c[0]}">${c[1]}</label><div class="field suffix"><input class="num" type="number" id="ch_${c[0]}" min="0" step="5" data-charge="${c[0]}" value="${c[2]}"><span class="sfx">€</span></div></div>`).join('');
+
+  document.querySelectorAll('[data-key]').forEach(el=>{
+    const k=el.dataset.key; el.value=S[k];
+    const numeric = el.type==='number' || k==='acomptePct';
+    el.addEventListener('input',()=>{ S[k] = numeric ? (parseFloat(el.value)||0) : el.value; update(); });
+  });
+  document.querySelectorAll('[data-time]').forEach(el=>el.addEventListener('input',()=>{S.time[el.dataset.time]=parseFloat(el.value)||0;update();}));
+  document.querySelectorAll('[data-charge]').forEach(el=>el.addEventListener('input',()=>{S.charges[el.dataset.charge]=parseFloat(el.value)||0;update();}));
+
+  // ---------- tabs ----------
+  document.querySelectorAll('nav.tabs button').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('nav.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+    document.querySelectorAll('section.tab').forEach(s=>s.classList.toggle('active',s.id==='tab-'+b.dataset.tab));
+    window.scrollTo({top:0});
+  }));
+  $('btnPrint').addEventListener('click',()=>window.print());
+
+  // ---------- compute ----------
+  function compute(){
+    const c={};
+    c.totalMin = Object.values(S.time).reduce((a,b)=>a+b,0);
+    c.tauxTotal = S.tauxCotis + S.tauxImpot + S.tauxCfp;
+    c.coef = Math.round((1/(1-c.tauxTotal/100))*1000)/1000;
+    c.chargesFixes = Object.values(S.charges).reduce((a,b)=>a+b,0);
+    c.caBrut = S.revenuNet*c.coef;
+    c.caTotal = c.caBrut + c.chargesFixes;
+    c.cotisMois = c.caBrut*S.tauxCotis/100;
+    c.impotMois = c.caBrut*S.tauxImpot/100;
+    c.cfpMois = c.caBrut*S.tauxCfp/100;
+    c.prelevTotal = c.cotisMois+c.impotMois+c.cfpMois;
+    const se = S.seances>0 ? S.seances : 1;
+    c.prixPlancher = c.caTotal/se;
+    c.tauxHoraireReel = c.totalMin>0 ? c.prixPlancher/(c.totalMin/60) : 0;
+    c.caAnnuel = c.caTotal*12;
+    c.depasseSeuil = c.caAnnuel > S.seuilFranchise;
+    c.chargesParSeance = c.chargesFixes/se; c.cotisParSeance=c.cotisMois/se; c.impotParSeance=c.impotMois/se; c.cfpParSeance=c.cfpMois/se; c.revenuParSeance=S.revenuNet/se;
+    c.acompteEssentielle = S.essentielleTarif*S.acomptePct/100;
+    // rentabilité
+    c.assujetti = S.regimeTVA==='assujetti';
+    c.prixFacture = S.sourcePrix==='signature'?S.signatureTarif:S.sourcePrix==='essentielle'?S.essentielleTarif:S.sourcePrix==='decouverte'?S.decouverteTarif:S.prixCustom;
+    c.seancesAn = S.seances*12;
+    c.coutFixeParSeance = c.seancesAn>0 ? (c.chargesFixes*12)/c.seancesAn : 0;
+    c.coutReelSeance = c.coutFixeParSeance + S.chargesVarSeance;
+    c.prelevSeance = c.prixFacture*c.tauxTotal/100;
+    c.tvaSeance = c.assujetti ? c.prixFacture*S.tauxTVA/100 : 0;
+    c.prixTTCSeance = c.prixFacture + c.tvaSeance;
+    c.margeSeance = c.prixFacture - c.coutReelSeance - c.prelevSeance;
+    c.margeMois = c.margeSeance*S.seances;
+    c.margeAn = c.margeSeance*c.seancesAn;
+    c.heuresSeance = c.totalMin/60;
+    c.tauxHoraireMarge = c.heuresSeance>0 ? c.margeSeance/c.heuresSeance : 0;
+    c.margeAnResistance = (c.prixFacture - S.chargesVarSeance - c.prelevSeance)*Math.max(0,c.seancesAn-2) - c.chargesFixes*12;
+    return c;
+  }
+
+  // ---------- render ----------
+  function update(){
+    const c = compute();
+    const t = (id,v)=>{ $(id).textContent=v; };
+
+    // Onglet 1
+    t('o_totalRow', hm(c.totalMin)); t('o_totalTime', hm(c.totalMin)); t('o_tauxHoraire', num(c.tauxHoraireReel,0)+' € / h');
+    $('o_calloutTaux').innerHTML = c.tauxHoraireReel<15
+      ? `<div class="callout gold"><p><b>Attention :</b> à ton prix plancher actuel, tu gagnes ${num(c.tauxHoraireReel,0)} € de l'heure, moins qu'un SMIC. Revois ton revenu cible, ton nombre de séances ou le temps passé par séance.</p></div>`
+      : `<div class="callout green"><p>À ${num(c.tauxHoraireReel,0)} € de l'heure, ton temps est correctement valorisé. Vérifie maintenant que tes tarifs affichés sont au-dessus du prix plancher.</p></div>`;
+    t('o_tauxTotal', num(c.tauxTotal,1));
+    t('o_sur100', `Sur 100 € encaissés, ${num(c.tauxTotal,1)} € partent en cotisations et impôt : il t'en reste ${num(100-c.tauxTotal,1)} €.`);
+    t('o_chargesFixes', eur(c.chargesFixes));
+    t('o_s1', num(c.tauxTotal,1)); t('o_s2', num(c.coef,3)); t('o_s3', eur(c.caBrut)); t('o_s4', eur(c.caTotal));
+    t('o_cotisMois', eur(c.cotisMois)); t('o_impotMois', eur(c.impotMois)); t('o_cfpMois', eur(c.cfpMois)); t('o_prelevTotal', eur(c.prelevTotal));
+    t('o_prixPlancher', eur(c.prixPlancher));
+    t('o_d1', eur(c.chargesParSeance)); t('o_d2', eur(c.cotisParSeance)); t('o_d3', eur(c.impotParSeance)); t('o_d4', eur(c.cfpParSeance)); t('o_d5', eur(c.revenuParSeance)); t('o_d6', eur(c.prixPlancher));
+    $('o_calloutSeuil').innerHTML = c.depasseSeuil ? `<div class="callout gold"><p><b>Seuil de franchise dépassé :</b> à ${eur(c.caAnnuel)} de CA annuel, tu passes au-dessus des ${eur(S.seuilFranchise)}. Tu devras facturer la TVA : anticipe-le dans tes prix (voir la section TVA ci-dessous).</p></div>` : '';
+    $('o_calloutOk').innerHTML = c.tauxHoraireReel>=15 ? `<div class="callout green"><p>Ton prix plancher de ${eur(c.prixPlancher)} couvre tes charges, tes prélèvements et ton revenu cible de ${eur(S.revenuNet)} net par mois avec ${S.seances} séance${S.seances>1?'s':''}.</p></div>` : '';
+
+    // TVA
+    const tvaS = c.prixPlancher*S.tauxTVA/100, tvaM = c.caTotal*S.tauxTVA/100;
+    $('o_tvaBlock').innerHTML = c.assujetti
+      ? `<div class="grid g4 mt"><div class="metric"><div class="k">Prix HT</div><div class="v">${eur(c.prixPlancher)}</div></div><div class="metric"><div class="k">TVA / séance</div><div class="v">${eur(tvaS)}</div></div><div class="metric dark"><div class="k">Prix TTC client</div><div class="v">${eur(c.prixPlancher+tvaS)}</div></div><div class="metric"><div class="k">TVA à reverser / mois</div><div class="v">${eur(tvaM)}</div></div></div>
+         <div class="callout green"><p>En contrepartie, tu récupères la TVA sur tes achats professionnels : matériel, logiciels, tirages, formation. Garde toutes tes factures.</p></div>`
+      : `<div class="callout green"><p>Tu factures sans TVA (mention obligatoire sur tes factures : « TVA non applicable, art. 293 B du CGI »). Ton prix affiché est ton prix encaissé, mais tu ne récupères pas la TVA sur tes achats.</p></div>`;
+    $('o_tvaCompare').innerHTML = [
+      ['Prix HT encaissé', eur(c.prixPlancher), eur(c.prixPlancher)],
+      ['TVA facturée / séance', '0 €', eur(tvaS)],
+      ['Prix payé par la cliente', eur(c.prixPlancher), eur(c.prixPlancher+tvaS)],
+      ['TVA à reverser / mois', '0 €', eur(tvaM)],
+      ['TVA récupérable sur les achats', 'Non', 'Oui'],
+      ['Mention sur facture', 'Art. 293 B du CGI', 'Taux '+num(S.tauxTVA,0)+' %'],
+    ].map(r=>`<tr><td>${r[0]}</td><td class="r"><b>${r[1]}</b></td><td class="r"><b>${r[2]}</b></td></tr>`).join('');
+
+    // Onglet 2
+    const tarifs=[300,500,700,900,1200], vols=[3,5,7,10], sim=S.tarifSim;
+    let nearest = tarifs.reduce((a,b)=>Math.abs(b-sim)<Math.abs(a-sim)?b:a);
+    const rowsArr = tarifs.map(tf=>({tf,mine:false}));
+    if(sim>0) rowsArr.push({tf:sim,mine:true});
+    rowsArr.sort((a,b)=>a.tf-b.tf || (a.mine?1:-1));
+    $('o_projTable').innerHTML = rowsArr.map(r=>{
+      const cls = r.mine?'mine':(r.tf===nearest?'near':'');
+      const label = r.mine ? `Mon tarif : ${eur(r.tf)}` : eur(r.tf);
+      return `<tr class="${cls}"><td>${label}</td>${vols.map(v=>`<td class="r">${eur(Math.round(r.tf*v*0.78))}</td>`).join('')}</tr>`;
+    }).join('');
+    let pc;
+    if(sim<=0) pc='Saisis un tarif pour voir la progression.';
+    else if(sim<=300) pc='Saisis un tarif supérieur à 300 € pour voir la progression.';
+    else { const below=tarifs.filter(x=>x<sim); const ref = below.length ? below[below.length-1] : 1200; const diff=Math.round((sim-ref)*5*0.78);
+      pc=`Passer de ${eur(ref)} à ${eur(sim)} à 5 séances/mois = <b>+${eur(diff)} net de plus par mois</b>, sans une séance de plus. Le tarif est le levier le plus rapide de ton activité.`; }
+    $('o_projCallout').innerHTML = `<div class="callout green"><p>${pc}</p></div>`;
+
+    // Onglet 3
+    const prev=(name,tarif,prest,cls)=>`<div class="card preview ${cls}"><h3>${name}</h3><div class="price">${eur(tarif)}</div><ul>${prest.split('\n').map(l=>l.trim()).filter(Boolean).map(l=>`<li>${esc(l)}</li>`).join('')}</ul></div>`;
+    $('o_previews').innerHTML = prev('Signature',S.signatureTarif,S.signaturePrest,'') + prev('Essentielle',S.essentielleTarif,S.essentiellePrest,'ess') + prev('Découverte',S.decouverteTarif,S.decouvertePrest,'');
+    t('o_acompte', eur(c.acompteEssentielle));
+
+    // Onglet 4
+    $('customWrap').style.display = S.sourcePrix==='custom' ? '' : 'none';
+    $('o_timeReadonly').innerHTML = TIMES.map(x=>`<tr><td>${x[1]}</td><td class="r">${S.time[x[0]]} min</td></tr>`).join('') + `<tr class="total"><td>TOTAL</td><td class="r">${hm(c.totalMin)}</td></tr>`;
+    $('o_coutsCard').innerHTML = `
+      <div class="row"><span>Prix facturé HT</span><b>${eur(c.prixFacture)}</b></div>
+      ${c.assujetti?`<div class="row"><span>TVA collectée (${num(S.tauxTVA,0)} %) — reversée, pas un revenu</span><b>${eur(c.tvaSeance)} · TTC ${eur(c.prixTTCSeance)}</b></div>`:''}
+      <div class="row"><span>− Charges fixes ramenées à la séance</span><b>${eur(c.coutFixeParSeance)}</b></div>
+      <div class="row"><span>− Charges variables</span><b>${eur(S.chargesVarSeance)}</b></div>
+      <div class="row"><span>− Prélèvements AE (${num(c.tauxTotal,1)} %)</span><b>${eur(c.prelevSeance)}</b></div>
+      <div class="row sum"><span>= Marge nette par séance</span><b>${eur(c.margeSeance)}</b></div>`;
+    t('o_margeSeance', eur(c.margeSeance)); t('o_margeMois', eur(c.margeMois)); t('o_margeAn', eur(c.margeAn));
+    const ratio = S.smicHoraire>0 ? c.tauxHoraireMarge/S.smicHoraire : 0;
+    const st = ratio>=1.5?['ok','Rentable']:ratio>=1?['mid','Juste à l\'équilibre']:['ko','Sous le SMIC horaire'];
+    $('o_smicBlock').innerHTML = `<div class="status ${st[0]}"><div class="k">${st[1]}</div><div class="v">${num(c.tauxHoraireMarge,0)} € / h de marge</div><div class="s">soit ${num(ratio,1)} × le SMIC horaire (${num(S.smicHoraire,2)} €) sur ${hm(c.totalMin)} de travail réel par séance.</div></div>`;
+    t('o_volAn', `${c.seancesAn} séances`); t('o_margeRes', eur(c.margeAnResistance)); t('o_perte', '− '+eur(Math.max(0,c.margeAn-c.margeAnResistance)));
+
+    // Onglet 5
+    t('s_plancher', eur(c.prixPlancher)); t('s_seances', String(S.seances)); t('s_revenu', eur(S.revenuNet)); t('s_ca', eur(c.caTotal)); t('s_prelev', eur(c.prelevTotal));
+    t('s_sig', eur(S.signatureTarif)); t('s_ess', eur(S.essentielleTarif)); t('s_dec', eur(S.decouverteTarif)); t('s_acompte', eur(c.acompteEssentielle));
+    t('s_decomp', `Prix plancher = charges fixes ${eur(c.chargesParSeance)} + cotisations ${eur(c.cotisParSeance)} + versement libératoire ${eur(c.impotParSeance)} + CFP ${eur(c.cfpParSeance)} + revenu net ${eur(c.revenuParSeance)} = ${eur(c.prixPlancher)} par séance, sur ${hm(c.totalMin)} de travail réel.`);
+  }
+  update();
+})();
+</script>
+</body>
+</html>
